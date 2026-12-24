@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1160" height="946" viewBox="0 0 1160 946" role="img" aria-labelledby="title desc">
-  <title id="title">喵译 4.3.0 本地翻译流程</title>
-  <desc id="desc">WPF 桌面端通过独立管道连接取词进程和翻译进程。中英整句可在本地调用独立 CPU 进程。程序更新与语言包安装均不需要上传原文。</desc>
+  <title id="title">喵译 4.3.1 本地翻译流程</title>
+  <desc id="desc">WPF 分别连接取词和翻译进程。取词目标和上一句分别传递，翻译内核处理换行和词义。可选整句模型在本机独立运行。</desc>
   <defs>
     <linearGradient id="bg" x1="0" x2=".8" y1="0" y2="1">
       <stop stop-color="#f2f9f7"/><stop offset="1" stop-color="#edf4f8"/>
@@ -19,8 +19,8 @@
   </defs>
   <rect width="1160" height="946" rx="28" fill="url(#bg)"/>
   <text class="head" x="42" y="62">喵译的本地翻译流程</text>
-  <text class="kind" x="1116" y="56" text-anchor="end">Windows x64　 /　 v4.3.0</text>
-  <text class="small" x="44" y="103">文字与画面只在本机处理。输入原文可直接翻译，屏幕取词先识别指针附近的文字。</text>
+  <text class="kind" x="1116" y="56" text-anchor="end">Windows x64　 /　 v4.3.1</text>
+  <text class="small" x="44" y="103">面板文字直接进入翻译进程。悬停与鱼骨先识别局部画面，所选文字和参考前文分别传递。</text>
 
   <rect class="card" x="42" y="141" width="332" height="489" rx="22"/>
   <text class="kind" x="70" y="184">C#　/　WPF　/　Win32</text>
@@ -42,9 +42,9 @@
     <text class="small" x="487" y="198">局部图像与坐标</text>
     <path class="link" d="M388 217H584"/>
     <path class="link" d="M586 269H390"/>
-    <text class="small" x="487" y="301">原文或词典释义</text>
+    <text class="small" x="487" y="301">原文与可用线索</text>
     <text class="kind" x="487" y="369">UTF-8 · JSON</text>
-    <text class="small" x="487" y="451">原文、语种与语境</text>
+    <text class="small" x="487" y="451">原文、语种与前文</text>
     <path class="link" d="M388 471H584"/>
     <path class="link" d="M586 533H390"/>
     <text class="small" x="487" y="568">译文与实际语种</text>
@@ -54,23 +54,23 @@
   <text class="title" x="626" y="185">取词进程</text>
   <text class="kind" x="1090" y="184" text-anchor="end">Python · reader</text>
   <text x="626" y="231">PaddleOCR　·　ONNX Runtime</text>
-  <text class="small" x="626" y="272">定位文字行，按指针选词或断句</text>
-  <text class="small" x="626" y="306">词典直接命中时，无需等待整句推理</text>
+  <text class="small" x="626" y="272">按指针选词或断句，识别同栏前文</text>
+  <text class="small" x="626" y="306">词义明确时，直接返回本地词典结果</text>
 
   <rect class="card" x="600" y="371" width="518" height="225" rx="22"/>
   <text class="title" x="626" y="417">翻译进程</text>
   <text class="kind" x="1090" y="416" text-anchor="end">Python · engine</text>
-  <text x="626" y="462">中英术语、常用表达与多语种词典</text>
-  <text class="small" x="626" y="503">标准翻译由 NLLB-200 在 CPU 上运行</text>
-  <text class="small" x="626" y="537">中英可参考 OPUS-MT 的候选译文</text>
-  <text class="small" x="626" y="571">安装增强包后，优先尝试中英整句推理</text>
+  <text x="626" y="462">段落与词义判断　·　多语种词典</text>
+  <text class="small" x="626" y="503">识别句中折行，按当前句和前文选义</text>
+  <text class="small" x="626" y="537">标准模型 NLLB-200，双语备用 OPUS-MT</text>
+  <text class="small" x="626" y="571">核对关键信息，按译文词界重新分行</text>
 
   <path class="link" marker-start="url(#arrow)" d="M854 610V655"/>
   <text class="small" x="877" y="638">独立管道</text>
   <rect x="42" y="669" width="1076" height="118" rx="20" fill="#def2ec" stroke="#9acfc0" stroke-width="1.6"/>
   <text class="title" x="70" y="713">中英整句增强</text>
   <text class="kind" x="1090" y="711" text-anchor="end">可选子进程　/　HY-MT1.5-1.8B　·　llama.cpp</text>
-  <text x="70" y="758">结合前文或术语提示生成候选，核对数字、标识和否定关系。组件不可用时回到标准翻译。</text>
+  <text x="70" y="758">参考前文和术语生成候选。若复述前文或遗漏词义，可调整提示再试。组件不可用时走标准翻译。</text>
 
   <path d="M42 827H1118" stroke="#b7cdd4"/>
   <text class="kind" x="44" y="865">软件更新</text>

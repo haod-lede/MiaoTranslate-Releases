@@ -1,4 +1,4 @@
-[喵译首页](../../README.md)　·　[技术架构](../architecture.md)　·　[下载 4.3.0](https://github.com/haod-lede/MiaoTranslate-Releases/releases/tag/v4.3.0)
+[喵译首页](../../README.md)　·　[技术架构](../architecture.md)　·　[下载 4.3.1](https://github.com/haod-lede/MiaoTranslate-Releases/releases/tag/v4.3.1)
 
 # 在桌面上用喵译
 
@@ -67,6 +67,6 @@
 
 <img align="right" src="update-menu.png" width="222" alt="软件更新菜单中的手动检查、本地安装及两个自动更新选项">
 
-点「设置 → 软件更新」，也可以右键系统托盘图标打开「软件更新」。默认会检查新版本，安装前先询问。要手动导入 [4.3.0 签名更新包](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.0/MiaoTranslate-4.3.0-update.zip)，请在 4.0 及之后的旧版中选择「从本地更新包安装」，直接选 ZIP。
+点「设置 → 软件更新」，也可以右键系统托盘图标打开「软件更新」。默认会检查新版本，安装前先询问。要手动导入 [4.3.1 签名更新包](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.1/MiaoTranslate-4.3.1-update.zip)，请在 4.0 及之后的旧版中选择「从本地更新包安装」，直接选 ZIP。
 
 [查看版本兼容和升级说明](../../README.md#download)　·　[了解签名校验和失败恢复](../architecture.md#updates)
