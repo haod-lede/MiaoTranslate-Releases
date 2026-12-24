@@ -1,18 +1,61 @@
-[项目介绍](../../README.md) · [技术架构](../architecture.md)
+[喵译首页](../../README.md)　·　[技术架构](../architecture.md)　·　[下载 4.2.0](https://github.com/haod-lede/MiaoTranslate-Releases/releases/tag/v4.2.0)
 
-# 小猫与鱼骨的交互
+# 在桌面上用喵译
 
-这些画面来自喵译 4.0 的桌面测试。平时可以收起主面板，只留下小猫和鱼骨。
+这些画面由 4.2.0 的实际控件配合示例背景渲染。点击或拖动底部的玻璃滑条，松开时切换模式。按住滑条时按 Esc 可以取消这次操作。
+
+<p align="center">
+  <img src="motion.gif" width="790" alt="水珠高光滑到选中的位置，鱼骨移动时游动，找到文字才出现水波">
+</p>
+
+## 从看见文字到复制译文
+
+| 单词 | 整句 |
+| :---: | :---: |
+| ![单词 cat 译为猫](word.png) | ![完整句子的译文为小猫坐在窗边。](sentence.png) |
+| 指向具体的词，结合上下文查义 | 以标点和上下文确定句子边界 |
+
+按 **Ctrl + Alt + H** 开启悬停。只有在卡片显示 **Ctrl + C** 时，这组按键才用于复制悬停译文。按下后得到译文本身，不含语种和标题。卡片上的「复制」也可以直接点击。
+
+| <img src="fish.png" width="78" alt="透明鱼骨悬浮球"> | <img src="finder.png" width="88" alt="拖动鱼骨，识别命中时出现水波"> | <img src="wave.png" width="88" alt="悬停识别水波"> |
+| :---: | :---: | :---: |
+| 单击鱼骨打开面板 | 看到水波后松手取词 | 悬停时出现水波，等待译文 |
+
+鱼骨和悬停共用「单词 / 整句」。拖到空白处松手可停放鱼骨。要把鱼骨放在文字上但不翻译，可以用右键或按住 Ctrl 拖动。
+
+<a id="settings"></a>
+## 齿轮里的三张页面
+
+按 **F1** 或点右上角齿轮。把鼠标移进说明页，用滚轮、PgUp 或 PgDn 上下查看，按 Esc 返回。
+
+<table>
+  <tr>
+    <th>设置</th><th>快捷键</th><th>桌面交互</th>
+  </tr>
+  <tr>
+    <td width="33%"><img src="settings.png" alt="背景透明度、悬停复制和软件更新"></td>
+    <td width="33%"><img src="shortcuts.png" alt="按使用场景分组的当前快捷键"></td>
+    <td width="34%"><img src="desktop-guide.png" alt="滚动阅读桌面操作和喂食说明"></td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="desktop-menu.png" width="695" alt="右键小猫，展开取词范围子菜单，选择单词或整句">
+</p>
+
+右键小猫或鱼骨也能切换悬停翻译和取词范围。收起主面板后，仍可用桌面工具。
+
+## 小猫的日常
 
 | 打盹 | 喂食 | 吃饱了 | 翻译完成 |
 | :---: | :---: | :---: | :---: |
-| ![小猫闭眼](nap.png) | ![鱼骨进入嘴里](bite.png) | ![小猫吃饱后的回应](fed.png) | ![译好啦](kitten.png) |
-| 移回指针唤醒 | 松开鱼骨喂食 | 鱼骨回到原位 | 点气泡复制译文 |
+| <img src="nap.png" width="174" alt="小猫打盹"> | <img src="bite.png" width="174" alt="小猫吃鱼骨"> | <img src="fed.png" width="174" alt="小猫吃饱后的回应"> | <img src="kitten.png" width="174" alt="翻译完成后弹出对话气泡"> |
+| 移回指针唤醒 | 拖到嘴边松手 | 鱼骨回到原位 | 点气泡复制面板译文 |
 
-## 水波代表什么
+## 检查更新
 
-| ![鱼骨悬浮球](fish.png) | ![鱼骨和水波](finder.png) | ![悬停水波](wave.png) |
-| :---: | :---: | :---: |
-| 单击打开面板 | 鱼骨识别到文字，松手翻译这一行 | 悬停识别到文字，等待译文卡片 |
+<img align="right" src="update-menu.png" width="222" alt="软件更新菜单中的手动检查、本地安装及两个自动更新选项">
 
-水波表示已读到文字。拖到空白处松手可以停放鱼骨。开启悬停时，鱼骨会暂时隐藏。
+点「设置 → 软件更新」，也可以右键系统托盘图标打开「软件更新」。默认会检查新版本，安装前先询问。要手动导入 [4.2.0 签名更新包](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.2.0/MiaoTranslate-4.2.0-update.zip)，请在 4.0 及之后的旧版中选择「从本地更新包安装」，直接选 ZIP。
+
+[查看版本兼容和升级说明](../../README.md#download)　·　[了解签名校验和失败恢复](../architecture.md#updates)

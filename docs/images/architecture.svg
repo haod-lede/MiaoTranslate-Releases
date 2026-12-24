@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1120" height="762" viewBox="0 0 1120 762" role="img" aria-labelledby="title desc">
-  <title id="title">喵译 4.0 的桌面进程、取词进程和翻译进程</title>
+  <title id="title">喵译 4.2.0 的桌面进程、取词进程和翻译进程</title>
   <desc id="desc">桌面进程把指针附近的小块图像发送给取词进程，收到原文或词义。如果还没有译文，桌面进程把原文和可用语境交给翻译进程。软件更新独立访问 GitHub Releases。</desc>
   <defs>
     <marker id="out" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M1 1 L8 4.5 L1 8" fill="none" stroke="#0a786d" stroke-width="1.5" stroke-linejoin="round"/></marker>
     <marker id="back" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M1 1 L8 4.5 L1 8" fill="none" stroke="#577383" stroke-width="1.5" stroke-linejoin="round"/></marker>
     <style>
-      text { font-family: "Segoe UI", "Microsoft YaHei UI", "Noto Sans CJK SC", "PingFang SC", sans-serif; font-size: 20px; fill: #213f44; }
+      text { font-family: "Alibaba PuHuiTi 2.0", "Segoe UI", "Microsoft YaHei UI", "Noto Sans CJK SC", "PingFang SC", sans-serif; font-size: 20px; fill: #213f44; }
       .title { font-size: 30px; font-weight: 700; fill: #123b3b; }
       .heading { font-size: 24px; font-weight: 700; fill: #103f41; }
       .key { font-size: 21px; font-weight: 600; }
@@ -23,7 +23,7 @@
     <path d="M18 23v2 M28 23v2 M20 29q1 2 3 0q2 2 3 0" fill="none" stroke="#0a655a" stroke-width="2" stroke-linecap="round"/>
   </g>
   <text class="title" x="99" y="65">喵译的本地翻译流程</text>
-  <text class="note" x="1082" y="61" text-anchor="end">Windows x64  ·  v4.0.0</text>
+  <text class="note" x="1082" y="61" text-anchor="end">Windows x64  ·  v4.2.0</text>
   <rect x="36" y="106" width="354" height="464" rx="22" fill="#fff" stroke="#bed7ce" stroke-width="1.5"/>
   <path d="M58 106H368Q390 106 390 128V192H36V128Q36 106 58 106" fill="#d8f1e8"/>
   <g transform="translate(61 135)" fill="none" stroke="#08796c" stroke-width="2.5" stroke-linecap="round">
@@ -37,12 +37,12 @@
   <path d="M62 300H364 M62 422H364" stroke="#d5e4e0"/>
   <circle cx="75" cy="334" r="14" fill="#0a786d"/><text class="index" x="75" y="339" text-anchor="middle">2</text>
   <text class="key" x="104" y="342">分派任务</text>
-  <text x="62" y="378">截取局部画面，检查落点</text>
+  <text x="62" y="378">确认落点，后台编码局部画面</text>
   <text class="note" x="62" y="404">直接输入的文本跳过屏幕识别</text>
   <circle cx="75" cy="460" r="14" fill="#0a786d"/><text class="index" x="75" y="465" text-anchor="middle">3</text>
   <text class="key" x="104" y="468">展示结果</text>
   <text x="62" y="505">翻译面板、浮动卡片、小猫气泡</text>
-  <text class="note" x="62" y="534">丢弃已经过期的取词结果</text>
+  <text class="note" x="62" y="534">悬停卡片可用 Ctrl + C 复制</text>
   <g text-anchor="middle">
     <text class="to" x="497" y="164">局部图像与坐标</text>
     <path d="M404 182H590" stroke="#0a786d" stroke-width="2.4" marker-end="url(#out)"/>
@@ -64,7 +64,7 @@
   <path d="M630 178H1058" stroke="#d5e4e0"/>
   <text class="key" x="630" y="213">PaddleOCR  ·  ONNX Runtime</text>
   <text x="630" y="251">定位文字行，按指针选词或断句</text>
-  <text class="note" x="630" y="286">悬停时优先查词，命中即可返回释义</text>
+  <text class="note" x="630" y="286">鱼骨与悬停共用单词和整句两种范围</text>
   <rect x="604" y="357" width="480" height="213" rx="22" fill="#fff" stroke="#bed7ce" stroke-width="1.5"/>
   <g transform="translate(628 384)" stroke="#08796c" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
     <path d="M1 4Q8 1 15 5Q22 1 29 4V26Q22 23 15 27Q8 23 1 26Z M15 5V27"/>
