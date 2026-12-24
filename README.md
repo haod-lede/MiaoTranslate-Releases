@@ -1,91 +1,94 @@
 <p align="center">
-  <img src="docs/images/kitten.png" width="126" alt="喵译的小猫和“译好啦，喵！”气泡">
+  <img src="docs/images/kitten.png" width="124" alt="喵译的小猫和“译好啦，喵！”气泡">
 </p>
 
 <h1 align="center">喵译 · MiaoTranslate</h1>
 
 <p align="center">
-  <strong>Windows 桌面离线翻译工具</strong><br>
-  鼠标停在单词上查意思，拖动鱼骨读一行，打开面板翻译整段。
+  <strong>给 Windows 桌面养一只会翻译的小猫</strong><br>
+  鼠标停在文字上查词，按 <kbd>Ctrl</kbd> + <kbd>C</kbd> 带走译文。翻译和屏幕识别都在本机完成。
 </p>
 
 <p align="center">
-  <a href="https://github.com/haod-lede/MiaoTranslate-Releases/releases/latest"><strong>下载最新版</strong></a>　·　
+  <a href="https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.2.0/MiaoTranslate-4.2-Win-x64-Offline.zip"><strong>下载 4.2.0 完整离线版</strong></a>　·　
+  <a href="#download">升级与 AI 安装</a>　·　
   <a href="docs/images/README.md">交互图集</a>　·　
-  <a href="docs/architecture.md">技术架构</a>　·　
-  <a href="https://github.com/haod-lede/MiaoTranslate-Releases/releases">版本记录</a>
+  <a href="docs/architecture.md">技术架构</a>
 </p>
 
-## 在原来的窗口里读外文
+## 读到哪个词，就翻译哪个词
 
-读网页、PDF 或图片里的文字时，按 <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>H</kbd> 开启悬停翻译。把鼠标停在 `The little cat is sitting by the window.` 的 `cat` 上，切换「单词」和「整句」，就能看到下面两种结果。面板里的草稿会保留。
+按 <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>H</kbd> 开启悬停翻译。比如读到 *The little cat is sitting by the window.*，把鼠标放在 **cat** 上，在底部滑条上方切换「单词」和「整句」，就能看到两种结果。原来的草稿会留在翻译面板里。
 
 <table>
   <tr>
     <td align="center" width="50%" rowspan="2">
-      <img src="docs/images/panel.png" width="360" alt="喵译 4.0 主面板，英文例句译为小猫坐在窗边。">
+      <img src="docs/images/panel.png" width="410" alt="喵译 4.2.0 透明面板，英文例句译为小猫坐在窗边。">
     </td>
     <td align="center" width="50%">
-      <strong>单词模式</strong><br>
-      <img src="docs/images/word.png" width="330" alt="单词 cat 的释义为猫"><br>
-      只看指针下的词
+      <strong>单词</strong><br>
+      <img src="docs/images/word.png" width="355" alt="cat 的译文是猫，卡片显示 Ctrl + C"><br>
+      看指针下这个词的意思
     </td>
   </tr>
   <tr>
     <td align="center">
-      <strong>整句模式</strong><br>
-      <img src="docs/images/sentence.png" width="330" alt="整句译文为小猫坐在窗边。"><br>
-      按标点找到这个词所在的句子
+      <strong>整句</strong><br>
+      <img src="docs/images/sentence.png" width="355" alt="整句译文为小猫坐在窗边。"><br>
+      看这个词所在的句子
     </td>
   </tr>
 </table>
 
-**同一个词，在一句话里也可能有两种意思。** 试着把鼠标依次停在下面两个粗体词上。
+**卡片上出现 Ctrl + C 时，按一下就能复制译文。** 鼠标移开、关闭卡片或切换取词范围后，喵译会释放这个快捷键。也可以点卡片上的「复制」。希望其他应用一直使用自己的复制快捷键，可以在齿轮设置里关闭「悬停复制」。
 
-> I will **book** a room and read a **book**.
+同一个词在一句话里也可能有两种意思。试着依次指向 I will **book** a room and read a **book**. 中的两个 **book**。第一个是「预订」，第二个是「书」。[看看喵译怎样借助上下文选义](docs/architecture.md#book)。
 
-第一个 `book` 是「预订」，第二个是「书」。喵译会参考指针所在的分句选义。线索不足时，卡片可能列出多个候选。[查看这个例子在程序里怎样处理](docs/architecture.md#book)
+<a id="download"></a>
+## 下载与升级
 
-## 下载与安装
+**Windows 10 / 11 x64** · 建议预留 3 GB · 个人非商业试用
 
-适用于 **Windows 10 / 11 x64**。建议预留 3 GB 空间。首次使用推荐完整离线版，解压后无需单独安装 Python 或下载翻译模型。
-
-| 你的情况 | 下载 4.0.0 | 操作 |
+| 你的情况 | 选择文件 | 下一步 |
 | --- | --- | --- |
-| 第一次使用 | [完整离线版 · 953 MB](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.0.0/MiaoTranslate-4.0-Win-x64-Offline.zip) | 全部解压到可写目录，双击 `MiaoTranslate.exe` |
-| 已经装了 3.9 | [升级包 · 8.2 MB](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.0.0/MiaoTranslate-4.0.0-update.zip) | 先从托盘退出并备份原目录，核对文件后解压到原程序所在目录，替换同名文件 |
-| 想让电脑上的 AI 协助安装 | [AI 安装包 · 43.6 MB](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.0.0/MiaoTranslate-4.0-Win-x64-AI.zip) | 解压后让助手阅读 `START_HERE.md`。首次安装另需联网下载约 1.05 GB |
+| 第一次使用 | [完整离线版 · 约 953 MB](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.2.0/MiaoTranslate-4.2-Win-x64-Offline.zip) | 全部解压到可写文件夹，双击 `MiaoTranslate.exe`。已包含运行环境、模型和词典 |
+| 已安装 4.0 或更新版本 | [签名更新包 · 约 8.2 MB](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.2.0/MiaoTranslate-4.2.0-update.zip) | 右键系统托盘中的喵译，选择「软件更新 → 检查更新」。也可点「从本地更新包安装」直接选 ZIP，无需解压 |
+| 仍在用 3.9 | [同一个更新包](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.2.0/MiaoTranslate-4.2.0-update.zip) | 从托盘退出并备份原目录，核对 SHA-256 后把更新包内容解压到原程序所在目录，替换同名文件 |
+| 想让电脑上的 AI 协助安装 | [AI 安装包 · 约 43.6 MB](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.2.0/MiaoTranslate-4.2-Win-x64-AI.zip) | 解压后让助手阅读 `START_HERE.md`。首次安装还要从 Hugging Face 和 PyPI 下载约 1.05 GB |
 
-[下载 SHA-256 校验表](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.0.0/SHA256SUMS.txt)。请将程序和 `model`、`runtime`、`src` 三个文件夹放在一起。运行环境需要 .NET Framework 4.8 和 Visual C++ x64 运行库。
+[核对 SHA-256](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.2.0/SHA256SUMS.txt)　·　[4.2.0 更新说明](https://github.com/haod-lede/MiaoTranslate-Releases/releases/tag/v4.2.0)　·　[所有版本](https://github.com/haod-lede/MiaoTranslate-Releases/releases)
 
-本仓库提供发行文件和技术文档。GitHub 的 **Code → Download ZIP** 只会下载本仓库里的文档和配图。安装程序请从上表或 [Releases](https://github.com/haod-lede/MiaoTranslate-Releases/releases/latest) 获取。
+请保持 `model`、`runtime`、`src` 和主程序在同一目录。系统需要 .NET Framework 4.8 与 Visual C++ x64 运行库。界面优先使用本机的阿里巴巴普惠体 2.0，缺少时使用备用字体。GitHub 的 **Code → Download ZIP** 和 **Source code** 仅含本仓库的文档与配图。
 
-## 鱼骨、小猫和翻译面板
+## 桌面上的三种用法
 
-<img align="right" src="docs/images/fish.png" width="64" alt="绿色圆形鱼骨悬浮球">
+<p align="center">
+  <img src="docs/images/motion.gif" width="790" alt="点击透明滑条切换桌面模式，鱼骨游到文字上后展开水波">
+</p>
 
-- **鱼骨取词**　左键拖到文字上，看到水波后松手即可翻译这一行。拖到空白处松手就停在那里。要把鱼骨放在文字上又不触发翻译，用右键拖动或按住 <kbd>Ctrl</kbd> 拖动。
-- **桌面小猫**　双击打开面板，指针移开时小猫会打盹。空闲时可以把鱼骨拖给小猫，或把小猫拖到鱼骨旁喂食。面板翻译完成后，点「译好啦，喵！」气泡可复制译文。
-- **翻译面板**　输入或粘贴文字后按 <kbd>Ctrl</kbd> + <kbd>Enter</kbd>。默认「智能互译」把中文译为英语，其他语言译为简体中文。也可以自己指定目标语言。
+- **桌面小猫**　单击互动，双击打开面板。鼠标移开会打盹。翻译完成后点小猫的气泡，可复制面板译文。
+- **鱼骨取词**　把鱼骨拖到文字上，看到水波再松手。拖到空白处能停放，用右键或按住 Ctrl 拖动可只换位置。也可以把鱼骨喂给小猫。
+- **悬停翻译**　停在文字上就能看译文。开启后鱼骨暂时隐藏，关闭后恢复之前的显示设置。鱼骨和悬停共用「单词 / 整句」范围。
 
-| 默认快捷键 | 功能 |
+按 **F1** 或点右上角齿轮打开设置。这里可以调背景透明度、开关悬停复制和管理软件更新。「快捷键」与「桌面交互」可上下滚动，按 Esc 逐级返回。[查看设置和桌面菜单](docs/images/README.md#settings)
+
+| 默认按键 | 功能 |
 | --- | --- |
 | <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>M</kbd> | 显示并唤醒小猫 |
-| <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>H</kbd> | 开关悬停翻译。开启时鱼骨暂时隐藏，关闭后恢复原来的显示设置 |
-| <kbd>Esc</kbd> | 先收起语言列表，再收起面板。要完全退出，请右键系统托盘里的喵译图标 |
+| <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>H</kbd> | 开关悬停翻译 |
+| <kbd>Ctrl</kbd> + <kbd>C</kbd> | 在显示该提示的悬停卡片上复制译文 |
+| <kbd>Ctrl</kbd> + <kbd>Enter</kbd> | 翻译面板里的文字 |
+| <kbd>Ctrl</kbd> + 滚轮 | 在面板内调整背景透明度 |
+| <kbd>Esc</kbd> | 返回上一级，或收起主面板。完全退出请用托盘菜单 |
 
-如果全局快捷键已被占用，以面板上显示的组合键为准。
+全局快捷键被其他程序占用时，请到「设置 → 快捷键」查看实际组合。
 
-## 离线使用与更新
+## 离线、更新与使用范围
 
-翻译、查词和屏幕文字识别都在电脑上完成。取词时，程序只读取指针附近的一小块画面，不保存截图或翻译历史。**收起面板会保留当前文字**，需要清除时请点「清空」。
+- **本地处理**　取词时只读取指针附近的小块画面，不保存截图或翻译历史。收起面板仍保留当前文字，点垃圾桶图标可清空。
+- **更新可选**　默认会从 GitHub 检查版本，安装前先询问。「空闲时自动安装」可单独开启。需完全离线时，在「软件更新」关闭自动检查。更新会重启程序，请先保存当前文字。
+- **语言覆盖**　面板提供 202 个语言、方言和文字变体选项。自动检测和屏幕识别覆盖其中一部分。遇到混排、同形词或小字号，可指定源语言或改用面板输入。重要译文请人工复核。
 
-4.0 默认从 GitHub 检查新版本，安装前会询问。点面板顶部的版本号，或右键托盘图标选「软件更新」，可关闭自动检查、开启「空闲时自动安装」、手动检查，或直接导入签名更新 ZIP。**从 4.0 开始，在软件内导入更新包无需解压。** 更新会重启程序，请先复制需要保留的原文和译文。
+[技术架构](docs/architecture.md) 介绍 C# / WPF 界面、两个 Python 工作进程、PaddleOCR、本地词典、翻译模型和更新恢复流程。也可单独[查看架构图](docs/images/architecture.svg)。
 
-## 语言范围与技术实现
-
-面板提供 **202 个语言、方言及文字变体选项**。自动检测和屏幕识别覆盖其中一部分。遇到同形词、混排或小字号，请先指定原文语言，必要时把原文粘贴到面板。
-
-[技术架构文档](docs/architecture.md) 介绍 C# / WPF 桌面端、两个 Python 工作进程、PaddleOCR、离线词典、翻译模型以及更新失败时的恢复流程。也可[单独打开架构图](docs/images/architecture.svg)。
-
-本发行包供个人非商业试用。主模型为 [NLLB-200 distilled 600M](https://huggingface.co/facebook/nllb-200-distilled-600M)，随包附有 CC BY-NC 4.0 许可。各模型、词典与运行库的来源和使用条件见安装目录中的 `README.md`、`model/SOURCES-*.md` 及各组件的许可文件。重要译文请人工复核。
+主模型为 [NLLB-200 distilled 600M](https://huggingface.co/facebook/nllb-200-distilled-600M)，发行包附有 CC BY-NC 4.0 许可。模型、词典与运行库的来源及使用条件见安装目录中的 `README.md`、`model/SOURCES-*.md` 及组件许可文件。
