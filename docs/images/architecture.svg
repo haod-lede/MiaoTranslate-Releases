@@ -1,90 +1,80 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="762" viewBox="0 0 1120 762" role="img" aria-labelledby="title desc">
-  <title id="title">喵译 4.2.0 的桌面进程、取词进程和翻译进程</title>
-  <desc id="desc">桌面进程把指针附近的小块图像发送给取词进程，收到原文或词义。如果还没有译文，桌面进程把原文和可用语境交给翻译进程。软件更新独立访问 GitHub Releases。</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="946" viewBox="0 0 1160 946" role="img" aria-labelledby="title desc">
+  <title id="title">喵译 4.3.0 本地翻译流程</title>
+  <desc id="desc">WPF 桌面端通过独立管道连接取词进程和翻译进程。中英整句可在本地调用独立 CPU 进程。程序更新与语言包安装均不需要上传原文。</desc>
   <defs>
-    <marker id="out" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M1 1 L8 4.5 L1 8" fill="none" stroke="#0a786d" stroke-width="1.5" stroke-linejoin="round"/></marker>
-    <marker id="back" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M1 1 L8 4.5 L1 8" fill="none" stroke="#577383" stroke-width="1.5" stroke-linejoin="round"/></marker>
+    <linearGradient id="bg" x1="0" x2=".8" y1="0" y2="1">
+      <stop stop-color="#f2f9f7"/><stop offset="1" stop-color="#edf4f8"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto-start-reverse"><path d="M0 0 6 3 0 6Z" fill="#508085"/></marker>
     <style>
-      text { font-family: "Alibaba PuHuiTi 2.0", "Segoe UI", "Microsoft YaHei UI", "Noto Sans CJK SC", "PingFang SC", sans-serif; font-size: 20px; fill: #213f44; }
-      .title { font-size: 30px; font-weight: 700; fill: #123b3b; }
-      .heading { font-size: 24px; font-weight: 700; fill: #103f41; }
-      .key { font-size: 21px; font-weight: 600; }
-      .note { font-size: 18px; fill: #4d6871; }
-      .tag { font-size: 17px; fill: #176d62; font-weight: 600; }
-      .to { font-size: 18px; fill: #086e63; font-weight: 600; }
-      .from { font-size: 18px; fill: #476579; }
-      .index { font-size: 15px; fill: #fff; font-weight: bold; }
+      text {font-family:"Alibaba PuHuiTi 2.0","Segoe UI","Microsoft YaHei UI","PingFang SC","Noto Sans CJK SC",sans-serif;font-size:21px;fill:#284653}
+      .head {font-size:37px;font-weight:700;fill:#133143}
+      .title {font-size:26px;font-weight:700;fill:#183847}
+      .small {font-size:19px;fill:#506977}
+      .kind {font-size:19px;fill:#00695d;font-weight:600}
+      .link {fill:none;stroke:#508085;stroke-width:2.5;marker-end:url(#arrow)}
+      .card {fill:white;stroke:#c2d9d8;stroke-width:1.6}
+      .num {font-weight:700;fill:#f4ffff;font-size:18px;text-anchor:middle}
     </style>
   </defs>
-  <rect width="1120" height="762" rx="24" fill="#f3f8f6"/>
-  <g transform="translate(36 31)">
-    <rect width="46" height="46" rx="14" fill="#08796c"/>
-    <path d="M9 25 L11 11 L19 16 Q23 15 27 16 L35 11 L37 25 C38 40 8 40 9 25Z" fill="#fffaf0"/>
-    <path d="M18 23v2 M28 23v2 M20 29q1 2 3 0q2 2 3 0" fill="none" stroke="#0a655a" stroke-width="2" stroke-linecap="round"/>
-  </g>
-  <text class="title" x="99" y="65">喵译的本地翻译流程</text>
-  <text class="note" x="1082" y="61" text-anchor="end">Windows x64  ·  v4.2.0</text>
-  <rect x="36" y="106" width="354" height="464" rx="22" fill="#fff" stroke="#bed7ce" stroke-width="1.5"/>
-  <path d="M58 106H368Q390 106 390 128V192H36V128Q36 106 58 106" fill="#d8f1e8"/>
-  <g transform="translate(61 135)" fill="none" stroke="#08796c" stroke-width="2.5" stroke-linecap="round">
-    <rect width="33" height="23" rx="4"/><path d="M16.5 23v6 M8 29h17"/>
-  </g>
-  <text class="heading" x="110" y="157">桌面进程</text>
-  <text class="tag" x="364" y="156" text-anchor="end">C# · WPF</text>
-  <circle cx="75" cy="232" r="14" fill="#0a786d"/><text class="index" x="75" y="237" text-anchor="middle">1</text>
-  <text class="key" x="104" y="240">接收操作</text>
-  <text x="62" y="275">面板输入、悬停、鱼骨拖放</text>
-  <path d="M62 300H364 M62 422H364" stroke="#d5e4e0"/>
-  <circle cx="75" cy="334" r="14" fill="#0a786d"/><text class="index" x="75" y="339" text-anchor="middle">2</text>
-  <text class="key" x="104" y="342">分派任务</text>
-  <text x="62" y="378">确认落点，后台编码局部画面</text>
-  <text class="note" x="62" y="404">直接输入的文本跳过屏幕识别</text>
-  <circle cx="75" cy="460" r="14" fill="#0a786d"/><text class="index" x="75" y="465" text-anchor="middle">3</text>
-  <text class="key" x="104" y="468">展示结果</text>
-  <text x="62" y="505">翻译面板、浮动卡片、小猫气泡</text>
-  <text class="note" x="62" y="534">悬停卡片可用 Ctrl + C 复制</text>
+  <rect width="1160" height="946" rx="28" fill="url(#bg)"/>
+  <text class="head" x="42" y="62">喵译的本地翻译流程</text>
+  <text class="kind" x="1116" y="56" text-anchor="end">Windows x64　 /　 v4.3.0</text>
+  <text class="small" x="44" y="103">文字与画面只在本机处理。输入原文可直接翻译，屏幕取词先识别指针附近的文字。</text>
+
+  <rect class="card" x="42" y="141" width="332" height="489" rx="22"/>
+  <text class="kind" x="70" y="184">C#　/　WPF　/　Win32</text>
+  <text class="title" x="70" y="225">桌面主进程</text>
+  <path d="M70 247H346" stroke="#d6e4e4"/>
+  <circle cx="85" cy="286" r="16" fill="#13766a"/><text class="num" x="85" y="292">1</text>
+  <text x="116" y="293" font-weight="600">接收操作</text>
+  <text x="70" y="335" class="small">输入、悬停、鱼骨拖放</text>
+  <circle cx="85" cy="389" r="16" fill="#13766a"/><text class="num" x="85" y="395">2</text>
+  <text x="116" y="396" font-weight="600">分派任务</text>
+  <text x="70" y="437" class="small">确认指针位置与取词范围</text>
+  <text x="70" y="470" class="small">丢弃移动后过期的结果</text>
+  <circle cx="85" cy="518" r="16" fill="#13766a"/><text class="num" x="85" y="524">3</text>
+  <text x="116" y="525" font-weight="600">显示译文</text>
+  <text x="70" y="565" class="small">主面板、浮动卡片、小猫气泡</text>
+  <text x="70" y="598" class="small">按提示用 Ctrl + C 复制</text>
+
   <g text-anchor="middle">
-    <text class="to" x="497" y="164">局部图像与坐标</text>
-    <path d="M404 182H590" stroke="#0a786d" stroke-width="2.4" marker-end="url(#out)"/>
-    <path d="M590 239H404" stroke="#577383" stroke-width="2.4" marker-end="url(#back)"/>
-    <text class="from" x="497" y="270">原文或词典结果</text>
-    <rect x="403" y="319" width="188" height="38" rx="19" fill="#deebe6"/>
-    <text class="tag" x="497" y="344">UTF-8 · 逐行 JSON</text>
-    <text class="to" x="497" y="407">原文、语种与语境</text>
-    <path d="M404 425H590" stroke="#0a786d" stroke-width="2.4" marker-end="url(#out)"/>
-    <path d="M590 482H404" stroke="#577383" stroke-width="2.4" marker-end="url(#back)"/>
-    <text class="from" x="497" y="513">译文与实际语种</text>
+    <text class="small" x="487" y="198">局部图像与坐标</text>
+    <path class="link" d="M388 217H584"/>
+    <path class="link" d="M586 269H390"/>
+    <text class="small" x="487" y="301">原文或词典释义</text>
+    <text class="kind" x="487" y="369">UTF-8 · JSON</text>
+    <text class="small" x="487" y="451">原文、语种与语境</text>
+    <path class="link" d="M388 471H584"/>
+    <path class="link" d="M586 533H390"/>
+    <text class="small" x="487" y="568">译文与实际语种</text>
   </g>
-  <rect x="604" y="106" width="480" height="213" rx="22" fill="#fff" stroke="#bed7ce" stroke-width="1.5"/>
-  <g transform="translate(630 132)" stroke="#08796c" stroke-width="2.6" stroke-linecap="round" fill="none">
-    <path d="M0 8V0H8 M20 0H28V8 M28 20V28H20 M8 28H0V20 M7 9H21 M7 15H21 M7 21H15"/>
-  </g>
-  <text class="heading" x="676" y="154">取词进程</text>
-  <text class="tag" x="1057" y="152" text-anchor="end">Python · reader</text>
-  <path d="M630 178H1058" stroke="#d5e4e0"/>
-  <text class="key" x="630" y="213">PaddleOCR  ·  ONNX Runtime</text>
-  <text x="630" y="251">定位文字行，按指针选词或断句</text>
-  <text class="note" x="630" y="286">鱼骨与悬停共用单词和整句两种范围</text>
-  <rect x="604" y="357" width="480" height="213" rx="22" fill="#fff" stroke="#bed7ce" stroke-width="1.5"/>
-  <g transform="translate(628 384)" stroke="#08796c" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M1 4Q8 1 15 5Q22 1 29 4V26Q22 23 15 27Q8 23 1 26Z M15 5V27"/>
-  </g>
-  <text class="heading" x="676" y="406">翻译进程</text>
-  <text class="tag" x="1057" y="404" text-anchor="end">Python · engine</text>
-  <path d="M630 429H1058" stroke="#d5e4e0"/>
-  <text class="key" x="630" y="464">本地词典  ·  NLLB-200  ·  OPUS-MT</text>
-  <text x="630" y="502">根据语境选义，按需生成和比较译文</text>
-  <text class="note" x="630" y="537">主模型由 CTranslate2 在 CPU 上执行 INT8 推理</text>
-  <rect x="36" y="600" width="1048" height="128" rx="21" fill="#e3ecf7" stroke="#cad9ea"/>
-  <text class="heading" x="63" y="648">软件更新</text>
-  <text class="note" x="63" y="685">可单独关闭自动检查</text>
-  <path d="M278 625V703" stroke="#b3c9da"/>
-  <text class="key" x="307" y="650">GitHub Releases</text>
-  <path d="M496 643h43" stroke="#577383" stroke-width="2.2" marker-end="url(#back)"/>
-  <path d="M692 643h43" stroke="#577383" stroke-width="2.2" marker-end="url(#back)"/>
-  <path d="M873 643h43" stroke="#577383" stroke-width="2.2" marker-end="url(#back)"/>
-  <text class="key" x="575" y="650">签名校验</text>
-  <text class="key" x="771" y="650">备份替换</text>
-  <text class="key" x="940" y="650">启动确认</text>
-  <text class="note" x="307" y="688">也可手动导入本地更新包。检查版本无需发送原文、译文或屏幕图像。</text>
+
+  <rect class="card" x="600" y="141" width="518" height="196" rx="22"/>
+  <text class="title" x="626" y="185">取词进程</text>
+  <text class="kind" x="1090" y="184" text-anchor="end">Python · reader</text>
+  <text x="626" y="231">PaddleOCR　·　ONNX Runtime</text>
+  <text class="small" x="626" y="272">定位文字行，按指针选词或断句</text>
+  <text class="small" x="626" y="306">词典直接命中时，无需等待整句推理</text>
+
+  <rect class="card" x="600" y="371" width="518" height="225" rx="22"/>
+  <text class="title" x="626" y="417">翻译进程</text>
+  <text class="kind" x="1090" y="416" text-anchor="end">Python · engine</text>
+  <text x="626" y="462">中英术语、常用表达与多语种词典</text>
+  <text class="small" x="626" y="503">标准翻译由 NLLB-200 在 CPU 上运行</text>
+  <text class="small" x="626" y="537">中英可参考 OPUS-MT 的候选译文</text>
+  <text class="small" x="626" y="571">安装增强包后，优先尝试中英整句推理</text>
+
+  <path class="link" marker-start="url(#arrow)" d="M854 610V655"/>
+  <text class="small" x="877" y="638">独立管道</text>
+  <rect x="42" y="669" width="1076" height="118" rx="20" fill="#def2ec" stroke="#9acfc0" stroke-width="1.6"/>
+  <text class="title" x="70" y="713">中英整句增强</text>
+  <text class="kind" x="1090" y="711" text-anchor="end">可选子进程　/　HY-MT1.5-1.8B　·　llama.cpp</text>
+  <text x="70" y="758">结合前文或术语提示生成候选，核对数字、标识和否定关系。组件不可用时回到标准翻译。</text>
+
+  <path d="M42 827H1118" stroke="#b7cdd4"/>
+  <text class="kind" x="44" y="865">软件更新</text>
+  <text class="small" x="170" y="865">GitHub 或本地 ZIP　→　签名与文件校验　→　备份替换　→　启动确认，失败时尝试恢复</text>
+  <text class="kind" x="44" y="908">语言包安装</text>
+  <text class="small" x="170" y="908">用户确认许可　→　下载或本地导入　→　核对文件并试译　→　下次翻译生效</text>
 </svg>

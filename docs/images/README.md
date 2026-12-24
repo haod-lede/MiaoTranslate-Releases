@@ -1,8 +1,8 @@
-[喵译首页](../../README.md)　·　[技术架构](../architecture.md)　·　[下载 4.2.0](https://github.com/haod-lede/MiaoTranslate-Releases/releases/tag/v4.2.0)
+[喵译首页](../../README.md)　·　[技术架构](../architecture.md)　·　[下载 4.3.0](https://github.com/haod-lede/MiaoTranslate-Releases/releases/tag/v4.3.0)
 
 # 在桌面上用喵译
 
-这些画面由 4.2.0 的实际控件配合示例背景渲染。点击或拖动底部的玻璃滑条，松开时切换模式。按住滑条时按 Esc 可以取消这次操作。
+设置首页和语言包页由 4.3.0 的实际控件配合示例背景渲染。取词、动画和桌面菜单沿用 4.2.0 的演示画面。点击或拖动底部的玻璃滑条，松开时切换模式。按住滑条时按 Esc 可以取消这次操作。
 
 <p align="center">
   <img src="motion.gif" width="790" alt="水珠高光滑到选中的位置，鱼骨移动时游动，找到文字才出现水波">
@@ -24,7 +24,7 @@
 鱼骨和悬停共用「单词 / 整句」。拖到空白处松手可停放鱼骨。要把鱼骨放在文字上但不翻译，可以用右键或按住 Ctrl 拖动。
 
 <a id="settings"></a>
-## 齿轮里的三张页面
+## 从齿轮进入设置
 
 按 **F1** 或点右上角齿轮。把鼠标移进说明页，用滚轮、PgUp 或 PgDn 上下查看，按 Esc 返回。
 
@@ -33,11 +33,22 @@
     <th>设置</th><th>快捷键</th><th>桌面交互</th>
   </tr>
   <tr>
-    <td width="33%"><img src="settings.png" alt="背景透明度、悬停复制和软件更新"></td>
+    <td width="33%"><img src="settings.png" alt="背景透明度、悬停复制、中英整句增强和软件更新"></td>
     <td width="33%"><img src="shortcuts.png" alt="按使用场景分组的当前快捷键"></td>
     <td width="34%"><img src="desktop-guide.png" alt="滚动阅读桌面操作和喂食说明"></td>
   </tr>
 </table>
+
+### 中英整句增强
+
+| 安装前 | 安装后 |
+| :---: | :---: |
+| <img src="sentence-pack.png" width="360" alt="查看模型许可，用户勾选确认后可下载或本地导入"> | <img src="sentence-verified.png" width="360" alt="语言包已安装，可以在本机校验并试译"> |
+| 阅读许可后，选择下载或本地导入 | 点「校验并试译」检查本机组件 |
+
+基础版无需安装此包也能使用。[查看中英整句指南](../translation.md)
+
+### 桌面菜单
 
 <p align="center">
   <img src="desktop-menu.png" width="695" alt="右键小猫，展开取词范围子菜单，选择单词或整句">
@@ -56,6 +67,6 @@
 
 <img align="right" src="update-menu.png" width="222" alt="软件更新菜单中的手动检查、本地安装及两个自动更新选项">
 
-点「设置 → 软件更新」，也可以右键系统托盘图标打开「软件更新」。默认会检查新版本，安装前先询问。要手动导入 [4.2.0 签名更新包](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.2.0/MiaoTranslate-4.2.0-update.zip)，请在 4.0 及之后的旧版中选择「从本地更新包安装」，直接选 ZIP。
+点「设置 → 软件更新」，也可以右键系统托盘图标打开「软件更新」。默认会检查新版本，安装前先询问。要手动导入 [4.3.0 签名更新包](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.0/MiaoTranslate-4.3.0-update.zip)，请在 4.0 及之后的旧版中选择「从本地更新包安装」，直接选 ZIP。
 
 [查看版本兼容和升级说明](../../README.md#download)　·　[了解签名校验和失败恢复](../architecture.md#updates)
