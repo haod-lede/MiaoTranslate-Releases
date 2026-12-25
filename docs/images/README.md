@@ -1,12 +1,29 @@
-[喵译首页](../../README.md)　·　[技术架构](../architecture.md)　·　[下载 4.3.1](https://github.com/haod-lede/MiaoTranslate-Releases/releases/tag/v4.3.1)
+[喵译首页](../../README.md)　·　[技术架构](../architecture.md)　·　[下载 4.3.2](https://github.com/haod-lede/MiaoTranslate-Releases/releases/tag/v4.3.2)
 
 # 在桌面上用喵译
 
-设置首页和语言包页由 4.3.0 的实际控件配合示例背景渲染。取词、动画和桌面菜单沿用 4.2.0 的演示画面。点击或拖动底部的玻璃滑条，松开时切换模式。按住滑条时按 Esc 可以取消这次操作。
+语言选择与重译示例来自 4.3.2 的实际窗口控件。设置首页和语言包页使用 4.3.0 的控件与示例背景，其余动画、单词与整句对比和桌面菜单沿用 4.2.0 的演示画面。
+
+点击或拖动底部的玻璃滑条，松开时切换模式。按住滑条时按 Esc 可以取消这次操作。
 
 <p align="center">
   <img src="motion.gif" width="790" alt="水珠高光滑到选中的位置，鱼骨移动时游动，找到文字才出现水波">
 </p>
+
+<a id="direction"></a>
+## 在卡片上从英语换到日语
+
+| 面板收起时的鱼骨结果 | 换成日语后的悬停结果 |
+| :---: | :---: |
+| ![鱼骨默认中译英，可点击英语、复制或面板](direction-fish.png) | ![悬停卡片用同一原文重译为日语](direction-japanese.png) |
+
+点卡片上方 **英语 ⌄**，输入 `ja` 搜索，选 **日语**。再点 **日语 ⌄** 可换回英语，或在底部 **恢复默认**。悬停和鱼骨共用这项选择，按原文语种分别记忆。
+
+<p align="center">
+  <img src="direction-choices.png" width="360" alt="目标语言列表。顶部搜索语言名称或缩写，底部恢复默认英语">
+</p>
+
+[试试不同语言分别记忆](../translation.md#direction)　·　[查看卡片重译流程](../architecture.md#direction)
 
 ## 从看见文字到复制译文
 
@@ -67,6 +84,6 @@
 
 <img align="right" src="update-menu.png" width="222" alt="软件更新菜单中的手动检查、本地安装及两个自动更新选项">
 
-点「设置 → 软件更新」，也可以右键系统托盘图标打开「软件更新」。默认会检查新版本，安装前先询问。要手动导入 [4.3.1 签名更新包](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.1/MiaoTranslate-4.3.1-update.zip)，请在 4.0 及之后的旧版中选择「从本地更新包安装」，直接选 ZIP。
+点「设置 → 软件更新」，也可以右键系统托盘图标打开「软件更新」。默认会检查新版本，安装前先询问。要手动导入 [4.3.2 签名更新包](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.2/MiaoTranslate-4.3.2-update.zip)，请在 4.0 及之后的旧版中选择「从本地更新包安装」，直接选 ZIP。
 
 [查看版本兼容和升级说明](../../README.md#download)　·　[了解签名校验和失败恢复](../architecture.md#updates)
