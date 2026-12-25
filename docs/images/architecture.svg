@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1160" height="946" viewBox="0 0 1160 946" role="img" aria-labelledby="title desc">
-  <title id="title">喵译 4.3.2 本地翻译流程</title>
-  <desc id="desc">WPF 分别连接取词和翻译进程。取词时判断方向，卡片切换语种时复用原文与语境。可选整句模型在本机独立运行。</desc>
+  <title id="title">喵译 4.3.3.1 本地翻译流程</title>
+  <desc id="desc">WPF 桌面端向取词进程请求单词、短语和整句候选。切换范围或语种时优先查卡片缓存，缺少的译文交给本地翻译进程。可选的中英整句模型独立运行。</desc>
   <defs>
     <linearGradient id="bg" x1="0" x2=".8" y1="0" y2="1">
       <stop stop-color="#f2f9f7"/><stop offset="1" stop-color="#edf4f8"/>
@@ -18,9 +18,9 @@
     </style>
   </defs>
   <rect width="1160" height="946" rx="28" fill="url(#bg)"/>
-  <text class="head" x="42" y="62">喵译的本地翻译流程</text>
-  <text class="kind" x="1116" y="56" text-anchor="end">Windows x64　 /　 v4.3.2</text>
-  <text class="small" x="44" y="103">悬停与鱼骨先识别原文、判断方向。卡片换语言时，原文与语境直接进入翻译进程，无需再次截图。</text>
+  <text class="head" x="42" y="62">一次取词，三种阅读范围</text>
+  <text class="kind" x="1116" y="56" text-anchor="end">Windows x64　 /　 v4.3.3.1</text>
+  <text class="small" x="44" y="103">同一张卡片切换范围或语言时，优先复用已有结果。只有缺少译文时才请求翻译进程。</text>
 
   <rect class="card" x="42" y="141" width="332" height="489" rx="22"/>
   <text class="kind" x="70" y="184">C#　/　WPF　/　Win32</text>
@@ -28,23 +28,23 @@
   <path d="M70 247H346" stroke="#d6e4e4"/>
   <circle cx="85" cy="286" r="16" fill="#13766a"/><text class="num" x="85" y="292">1</text>
   <text x="116" y="293" font-weight="600">接收操作</text>
-  <text x="70" y="335" class="small">面板、悬停、鱼骨、切换语种</text>
+  <text x="70" y="335" class="small">面板、悬停、鱼骨、卡片</text>
   <circle cx="85" cy="389" r="16" fill="#13766a"/><text class="num" x="85" y="395">2</text>
   <text x="116" y="396" font-weight="600">分派任务</text>
-  <text x="70" y="437" class="small">确认指针位置与取词范围</text>
-  <text x="70" y="470" class="small">只接收当前有效的译文</text>
+  <text x="70" y="437" class="small">核对指针位置和任务编号</text>
+  <text x="70" y="470" class="small">按范围和目标语查找译文</text>
   <circle cx="85" cy="518" r="16" fill="#13766a"/><text class="num" x="85" y="524">3</text>
-  <text x="116" y="525" font-weight="600">显示译文</text>
-  <text x="70" y="565" class="small">主面板、浮动卡片、小猫气泡</text>
-  <text x="70" y="598" class="small">按原文语种记住目标语言</text>
+  <text x="116" y="525" font-weight="600">呈现与复制</text>
+  <text x="70" y="565" class="small">高亮原文，显示语境线索</text>
+  <text x="70" y="598" class="small">优先复制手动选择的文字</text>
 
   <g text-anchor="middle">
-    <text class="small" x="487" y="198">局部图像与坐标</text>
+    <text class="small" x="487" y="198">局部画面或摘要</text>
     <path class="link" d="M388 217H584"/>
     <path class="link" d="M586 269H390"/>
-    <text class="small" x="487" y="301">原文、方向与语境</text>
+    <text class="small" x="487" y="301">范围、标记与释义</text>
     <text class="kind" x="487" y="369">UTF-8 · JSON</text>
-    <text class="small" x="487" y="451">原文、语种与前文</text>
+    <text class="small" x="487" y="451">原文、方向与语境</text>
     <path class="link" d="M388 471H584"/>
     <path class="link" d="M586 533H390"/>
     <text class="small" x="487" y="568">译文与实际语种</text>
@@ -54,13 +54,13 @@
   <text class="title" x="626" y="185">取词进程</text>
   <text class="kind" x="1090" y="184" text-anchor="end">Python · reader</text>
   <text x="626" y="231">PaddleOCR　·　ONNX Runtime</text>
-  <text class="small" x="626" y="272">按指针选词或断句，结合语境识别原文</text>
-  <text class="small" x="626" y="306">判断翻译方向，再尝试用本地词典回答</text>
+  <text class="small" x="626" y="272">定位落点，识别单词、短语与整句</text>
+  <text class="small" x="626" y="306">判断方向和词义，返回多段高亮位置</text>
 
   <rect class="card" x="600" y="371" width="518" height="225" rx="22"/>
   <text class="title" x="626" y="417">翻译进程</text>
   <text class="kind" x="1090" y="416" text-anchor="end">Python · engine</text>
-  <text x="626" y="462">段落与词义判断　·　多语种词典</text>
+  <text x="626" y="462">多语词典　·　CTranslate2</text>
   <text class="small" x="626" y="503">识别句中折行，按当前句和前文选义</text>
   <text class="small" x="626" y="537">标准模型 NLLB-200，双语备用 OPUS-MT</text>
   <text class="small" x="626" y="571">核对关键信息，按译文词界重新分行</text>
@@ -70,7 +70,7 @@
   <rect x="42" y="669" width="1076" height="118" rx="20" fill="#def2ec" stroke="#9acfc0" stroke-width="1.6"/>
   <text class="title" x="70" y="713">中英整句增强</text>
   <text class="kind" x="1090" y="711" text-anchor="end">可选子进程　/　HY-MT1.5-1.8B　·　llama.cpp</text>
-  <text x="70" y="758">参考前文和术语生成候选。若复述前文或遗漏词义，可调整提示再试。组件不可用时走标准翻译。</text>
+  <text x="70" y="758">参考前文和术语生成候选，检查是否复述前文或遗漏词义。组件不可用时回到标准翻译。</text>
 
   <path d="M42 827H1118" stroke="#b7cdd4"/>
   <text class="kind" x="44" y="865">软件更新</text>
