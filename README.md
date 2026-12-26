@@ -43,6 +43,24 @@
 <a id="download"></a>
 ## 下载与升级
 
+### 4.3.3.2 预览版 · 单独调整鱼骨和小猫
+
+打开翻译面板，按 **F1**，在「鱼骨大小」和「小猫大小」旁分别点 **−** 或 **+**。也可以右键悬浮球或小猫，直接选 **40%～100%**。两项大小分别保存，点「还原」只恢复这一项。
+
+按 **Ctrl + Alt + H** 关闭悬停翻译时，鱼骨会立即出现，继续使用你选的大小。拖动取词时，准星和识别范围保持原样。快捷键以设置页显示为准。
+
+[下载 Windows x64 预览更新包（约 8.2 MB）](https://github.com/haod-lede/MiaoTranslate-Releases/raw/main/preview/4.3.3.2/MiaoTranslate-4.3.3.2-Win-x64-preview.zip) · 适用于下方的 **4.3.3.1 完整离线版**。
+
+1. 保存面板文字，从托盘退出喵译。复制一份 4.3.3.1 的完整程序目录，保留原目录以便回退。
+2. 核对压缩包的 SHA-256，解压到副本中，替换 `MiaoTranslate.exe`、`README.md` 和 `checksums.json`。
+3. 双击副本里的 `MiaoTranslate.exe`，在设置里确认显示 **v4.3.3.2**。若要回退，退出预览版后运行原目录的喵译。
+
+这是手动安装的预览包，未使用正式更新签名，无法在「软件更新」中导入。正式版和自动更新通道保持不变。
+
+SHA-256 为 `b9b2b47bd37bb2aba88b89e6b4d2bd5ebb8b2f1b154ca22c6598c3eb1be80f2a`。
+
+### 4.3.3.1 正式版
+
 | 使用场景 | 下载 | 操作 |
 | --- | --- | --- |
 | 第一次使用 | [完整离线版 · 约 953 MB](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.3.1/MiaoTranslate-4.3.3.1-Win-x64-Offline.zip) | 全部解压到可写目录，双击 `MiaoTranslate.exe`。包含基础模型、运行环境、OCR 和词典 |
