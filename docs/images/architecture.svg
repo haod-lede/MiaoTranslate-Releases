@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="946" viewBox="0 0 1160 946" role="img" aria-labelledby="title desc">
-  <title id="title">喵译 4.3.3.1 本地翻译流程</title>
-  <desc id="desc">WPF 桌面端向取词进程请求单词、短语和整句候选。切换范围或语种时优先查卡片缓存，缺少的译文交给本地翻译进程。可选的中英整句模型独立运行。</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="1188" viewBox="0 0 1160 1188" role="img" aria-labelledby="title desc">
+  <title id="title">喵译 4.3.5 的桌面交互、本地翻译与签名更新</title>
+  <desc id="desc">小猫和鱼骨可以分别贴边与淡化。全屏免打扰时暂停取词。WPF 桌面端向取词进程请求单词、短语和整句候选。切换范围或语种时优先查卡片缓存，缺少的译文交给本地翻译进程。可选的中英整句模型独立运行。4.3.4 及之后的客户端读取新版清单，更早的自动更新客户端先安装过渡版。</desc>
   <defs>
     <linearGradient id="bg" x1="0" x2=".8" y1="0" y2="1">
       <stop stop-color="#f2f9f7"/><stop offset="1" stop-color="#edf4f8"/>
@@ -17,11 +17,26 @@
       .num {font-weight:700;fill:#f4ffff;font-size:18px;text-anchor:middle}
     </style>
   </defs>
-  <rect width="1160" height="946" rx="28" fill="url(#bg)"/>
-  <text class="head" x="42" y="62">一次取词，三种阅读范围</text>
-  <text class="kind" x="1116" y="56" text-anchor="end">Windows x64　 /　 v4.3.3.1</text>
-  <text class="small" x="44" y="103">同一张卡片切换范围或语言时，优先复用已有结果。只有缺少译文时才请求翻译进程。</text>
+  <rect width="1160" height="1188" rx="28" fill="url(#bg)"/>
+  <text class="head" x="42" y="62">从桌面取词到本地翻译</text>
+  <text class="kind" x="1116" y="56" text-anchor="end">Windows x64　 /　 v4.3.5</text>
+  <text class="small" x="44" y="103">桌面端决定何时取词，两个本机进程分别负责文字识别和翻译。已有结果可以直接在卡片上切换。</text>
 
+  <g>
+    <rect x="42" y="137" width="1076" height="139" rx="20" fill="#dceef6" stroke="#adcedd" stroke-width="1.6"/>
+    <path d="M399 159V254 M757 159V254" stroke="#a6c8d8" stroke-width="1.5"/>
+    <text x="70" y="177" class="title">小猫与鱼骨</text>
+    <text x="70" y="215" class="small">各自保存大小、透明度与贴边</text>
+    <text x="70" y="247" class="small">闲置可淡化，靠近时展开</text>
+    <text x="425" y="177" class="title">临时悬停</text>
+    <text x="425" y="215" class="small">按住 Ctrl + Alt + 空格取词</text>
+    <text x="425" y="247" class="small">松开清理临时结果，恢复原模式</text>
+    <text x="784" y="177" class="title">全屏免打扰</text>
+    <text x="784" y="215" class="small">前台窗口覆盖所在屏幕时</text>
+    <text x="784" y="247" class="small">收起工具，暂停屏幕取词</text>
+  </g>
+
+  <g transform="translate(0 162)">
   <rect class="card" x="42" y="141" width="332" height="489" rx="22"/>
   <text class="kind" x="70" y="184">C#　/　WPF　/　Win32</text>
   <text class="title" x="70" y="225">桌面主进程</text>
@@ -71,10 +86,13 @@
   <text class="title" x="70" y="713">中英整句增强</text>
   <text class="kind" x="1090" y="711" text-anchor="end">可选子进程　/　HY-MT1.5-1.8B　·　llama.cpp</text>
   <text x="70" y="758">参考前文和术语生成候选，检查是否复述前文或遗漏词义。组件不可用时回到标准翻译。</text>
-
-  <path d="M42 827H1118" stroke="#b7cdd4"/>
-  <text class="kind" x="44" y="865">软件更新</text>
-  <text class="small" x="170" y="865">GitHub 或本地 ZIP　→　签名与文件校验　→　备份替换　→　启动确认，失败时尝试恢复</text>
-  <text class="kind" x="44" y="908">语言包安装</text>
-  <text class="small" x="170" y="908">用户确认许可　→　下载或本地导入　→　核对文件并试译　→　下次翻译生效</text>
+  </g>
+  <rect class="card" x="42" y="976" width="1076" height="181" rx="20"/>
+  <text class="kind" x="70" y="1016">版本发现</text>
+  <text class="small" x="204" y="1016">4.0 至 4.3.3.2 读原清单，先装 4.3.4。重启后读 v2 清单，升级至 4.3.5。</text>
+  <text class="kind" x="70" y="1063">安装更新</text>
+  <text class="small" x="204" y="1063">在线或本地 ZIP　→　验证签名与文件　→　备份替换　→　确认启动，失败时尝试恢复</text>
+  <path d="M70 1090H1090" stroke="#c2d9d8"/>
+  <text class="kind" x="70" y="1129">语言包安装</text>
+  <text class="small" x="204" y="1129">用户确认许可　→　下载或本地导入　→　核对文件并试译　→　下次翻译生效</text>
 </svg>
