@@ -1,8 +1,8 @@
-[喵译首页](../../README.md)　·　[技术架构](../architecture.md)　·　[下载 4.3.3.1](https://github.com/haod-lede/MiaoTranslate-Releases/releases/tag/v4.3.3.1)
+[喵译首页](../../README.md)　·　[技术架构](../architecture.md)　·　[下载 4.3.4](https://github.com/haod-lede/MiaoTranslate-Releases/releases/tag/v4.3.4)
 
 # 在桌面上用喵译
 
-前五张操作图取自 4.3.3.1 的实际窗口控件。后续示例保留了 4.3.2 的语种切换、4.3.0 的设置与语言包页面，以及 4.2.0 的桌面动画、菜单和卡片。旧图中的取词范围只有两档，当前版本增加了「智能」。
+大小调节图来自 4.3.4 的设置窗口。短语和复制示例保留了 4.3.3.1 的实际控件，其他图片也保留了早期版本的语种切换、语言包页面和动画。部分旧图只有两档取词范围，当前版本增加了「智能」。
 
 <a id="smart"></a>
 ## 从一个短语到选中两个字
@@ -75,6 +75,12 @@
 <a id="settings"></a>
 ## 从齿轮进入设置
 
+按 **F1**，分别点「小猫大小」和「鱼骨大小」一行的 **−** 或 **+**。下图里，小猫保留 70%，鱼骨缩小到 50%。点击右侧的「还原」只会恢复同一行的大小。也可以右键小猫或鱼骨直接选比例。
+
+<p align="center"><img src="sizes-4.3.4.png" width="450" alt="4.3.4 常用设置，小猫大小 70%，鱼骨大小 50%，每项各有减小、增大和还原按钮"></p>
+
+用 **Ctrl + Alt + H** 关闭悬停翻译时，鱼骨会按上次保存的大小重新出现。
+
 按 **F1** 或点右上角齿轮。把鼠标移进说明页，用滚轮、PgUp 或 PgDn 上下查看，按 Esc 返回。
 
 <table>
@@ -116,6 +122,6 @@
 
 <img align="right" src="update-menu.png" width="222" alt="软件更新菜单中的手动检查、本地安装及两个自动更新选项">
 
-点「设置 → 软件更新」，也可以右键系统托盘图标打开「软件更新」。默认会检查新版本，安装前先询问。要手动导入 [4.3.3.1 签名更新包](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.3.1/MiaoTranslate-4.3.3.1-update.zip)，请在 4.0 及之后的旧版中选择「从本地更新包安装」，直接选 ZIP。
+点「设置 → 软件更新」，也可以右键系统托盘图标打开「软件更新」。默认会检查新版本，安装前先询问。要手动导入 [4.3.4 签名更新包](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.4/MiaoTranslate-4.3.4-update.zip)，请在 4.0 至 4.3.3.2 中选择「从本地更新包安装」，直接选 ZIP。
 
 [查看版本兼容和升级说明](../../README.md#download)　·　[了解签名校验和失败恢复](../architecture.md#updates)

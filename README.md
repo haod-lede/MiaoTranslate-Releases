@@ -11,13 +11,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.3.1/MiaoTranslate-4.3.3.1-Win-x64-Offline.zip"><strong>下载 4.3.3.1 完整离线版</strong></a>　·　
+  <a href="https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.4/MiaoTranslate-4.3.4-Win-x64-Offline.zip"><strong>下载 4.3.4 完整离线版</strong></a>　·　
   <a href="#download">下载与升级</a>　·　
   <a href="docs/translation.md#smart">取词与复制</a>　·　
   <a href="docs/architecture.md">技术架构</a>
 </p>
 
-## 4.3.3.1 里的 *take off* 有两种读法
+## *take off* 有两种读法
 
 在 **The plane will take off at noon.** 里，*take off* 是「起飞」。换成 **Please take off your coat.**，它就成了「脱下」。把鼠标停在 **take** 上，卡片会标出一起读的词，并显示帮助判断词义的线索。
 
@@ -43,36 +43,24 @@
 <a id="download"></a>
 ## 下载与升级
 
-### 4.3.3.2 预览版 · 单独调整鱼骨和小猫
+### 4.3.4 正式版 · 小猫和鱼骨可以分别调大小
 
-打开翻译面板，按 **F1**，在「鱼骨大小」和「小猫大小」旁分别点 **−** 或 **+**。也可以右键悬浮球或小猫，直接选 **40%～100%**。两项大小分别保存，点「还原」只恢复这一项。
+在翻译面板按 **F1**，用「小猫大小」和「鱼骨大小」旁的 **−** 或 **+** 分别调整。也可以右键小猫或鱼骨，直接选 **40%～100%**。两项大小分别保存，点「还原」只会恢复当前这一项。
 
-按 **Ctrl + Alt + H** 关闭悬停翻译时，鱼骨会立即出现，继续使用你选的大小。拖动取词时，准星和识别范围保持原样。快捷键以设置页显示为准。
-
-[下载 Windows x64 预览更新包（约 8.2 MB）](https://github.com/haod-lede/MiaoTranslate-Releases/raw/main/preview/4.3.3.2/MiaoTranslate-4.3.3.2-Win-x64-preview.zip) · 适用于下方的 **4.3.3.1 完整离线版**。
-
-1. 保存面板文字，从托盘退出喵译。复制一份 4.3.3.1 的完整程序目录，保留原目录以便回退。
-2. 核对压缩包的 SHA-256，解压到副本中，替换 `MiaoTranslate.exe`、`README.md` 和 `checksums.json`。
-3. 双击副本里的 `MiaoTranslate.exe`，在设置里确认显示 **v4.3.3.2**。若要回退，退出预览版后运行原目录的喵译。
-
-这是手动安装的预览包，未使用正式更新签名，无法在「软件更新」中导入。正式版和自动更新通道保持不变。
-
-SHA-256 为 `b9b2b47bd37bb2aba88b89e6b4d2bd5ebb8b2f1b154ca22c6598c3eb1be80f2a`。
-
-### 4.3.3.1 正式版
+按 **Ctrl + Alt + H** 关闭悬停翻译，鱼骨会立即出现，沿用你选的大小。拖动取词时，准星和识别范围保持原样。快捷键以设置页显示为准。[查看大小调节示例](docs/images/README.md#settings)
 
 | 使用场景 | 下载 | 操作 |
 | --- | --- | --- |
-| 第一次使用 | [完整离线版 · 约 953 MB](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.3.1/MiaoTranslate-4.3.3.1-Win-x64-Offline.zip) | 全部解压到可写目录，双击 `MiaoTranslate.exe`。包含基础模型、运行环境、OCR 和词典 |
-| 正在用 4.0 至 4.3.2 | [签名更新包 · 约 8.3 MB](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.3.1/MiaoTranslate-4.3.3.1-update.zip) | 先保存面板文字，在「设置 → 软件更新」检查更新。若无法连接 GitHub，用「从本地更新包安装」直接选 ZIP，无需解压 |
-| 仍在用 3.9 | [同一个更新包](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.3.1/MiaoTranslate-4.3.3.1-update.zip) | 先从托盘退出并备份原目录，核对 SHA-256 后把更新包解压到原程序目录，替换同名文件 |
-| 希望电脑上的 AI 协助安装 | [AI 安装包 · 约 43.7 MB](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.3.1/MiaoTranslate-4.3.3.1-Win-x64-AI.zip) | 全部解压后让助手阅读 `START_HERE.md`。首次安装还需从 Hugging Face 和 PyPI 下载约 1.05 GB |
+| 第一次使用 | [完整离线版 · 约 953 MB](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.4/MiaoTranslate-4.3.4-Win-x64-Offline.zip) | 全部解压到可写目录，双击 `MiaoTranslate.exe`。包含基础模型、运行环境、OCR 和词典 |
+| 正在用 4.0 至 4.3.3.2，含预览版 | [签名更新包 · 约 8.3 MB](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.4/MiaoTranslate-4.3.4-update.zip) | 先保存面板文字，在「设置 → 软件更新」检查更新。若无法连接 GitHub，用「从本地更新包安装」直接选 ZIP，无需解压 |
+| 仍在用 3.9 | [同一个更新包](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.4/MiaoTranslate-4.3.4-update.zip) | 先从托盘退出并备份原目录，核对 SHA-256 后把更新包解压到原程序目录，替换同名文件 |
+| 希望电脑上的 AI 协助安装 | [AI 安装包 · 约 43.7 MB](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.4/MiaoTranslate-4.3.4-Win-x64-AI.zip) | 全部解压后让助手阅读 `START_HERE.md`。首次安装还需从 Hugging Face 和 PyPI 下载约 1.05 GB |
 
-**升级时看到 4.3.3？** 旧版更新器只认三段版本号。它拿到的是同一份签名更新包，安装后在「设置 → 软件更新」核对 **4.3.3.1**。用过本地预览版 4.3.3.0 的用户请把完整离线版解压到新目录运行。已经显示 4.3.3.1 的用户无需重装。
+**升级后看到 4.3.4.0 即已完成。** 本版切换软件更新签名密钥。旧版先安装 4.3.4，重启后再检查后续版本。已经使用 4.3.4 的用户无需重复安装。两份 JSON 清单由客户端自动读取，无需单独下载。
 
 更新会保留原目录中的个人设置和已安装的中英整句增强包。基础翻译和屏幕取词在本机完成，软件检查更新时会访问 GitHub。
 
-[核对 SHA-256](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.3.1/SHA256SUMS.txt)　·　[4.3.3.1 更新说明](https://github.com/haod-lede/MiaoTranslate-Releases/releases/tag/v4.3.3.1)　·　[历史版本](https://github.com/haod-lede/MiaoTranslate-Releases/releases)
+[核对 SHA-256](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.4/SHA256SUMS.txt)　·　[4.3.4 更新说明](https://github.com/haod-lede/MiaoTranslate-Releases/releases/tag/v4.3.4)　·　[历史版本](https://github.com/haod-lede/MiaoTranslate-Releases/releases)
 
 - **运行环境**　Windows 10 / 11 x64、.NET Framework 4.8、[Visual C++ x64 运行库](https://aka.ms/vc14/vc_redist.x64.exe)。建议预留 3 GB，保留 `model`、`runtime`、`src` 和主程序的相对位置。
 - **可选语言包**　中英整句增强需另下载约 1.07 GB，建议额外预留 1.3 GB。仅在用户确认后安装，支持暂停续传和本地导入。[模型许可](https://huggingface.co/tencent/HY-MT1.5-1.8B-GGUF/blob/265b2e615a7dc9b06c435dc878829ad99a512ba2/License.txt)有适用地区限制，请先阅读。
@@ -120,9 +108,9 @@ SHA-256 为 `b9b2b47bd37bb2aba88b89e6b4d2bd5ebb8b2f1b154ca22c6598c3eb1be80f2a`�
 
 - **桌面小猫**　单击互动，双击打开面板。鼠标移开会打盹。翻译完成后点小猫的气泡，可复制面板译文。
 - **鱼骨取词**　把鱼骨拖到文字上，看到水波再松手。拖到空白处能停放，用右键或按住 Ctrl 拖动可只换位置。也可以把鱼骨喂给小猫。
-- **悬停翻译**　停在文字上就能看译文。开启后鱼骨暂时隐藏，关闭后恢复之前的显示设置。鱼骨和悬停共用「单词 / 智能 / 整句」设置。悬停翻译保留面板草稿。
+- **悬停翻译**　停在文字上就能看译文。开启后鱼骨暂时隐藏，用快捷键关闭悬停后，鱼骨立即出现。鱼骨和悬停共用「单词 / 智能 / 整句」设置。悬停翻译保留面板草稿。
 
-按 **F1** 或点右上角齿轮打开设置。这里可以调背景透明度、开关悬停复制和管理软件更新。「中英整句增强」「快捷键」和「桌面交互」都可上下滚动，按 Esc 逐级返回。[查看设置和桌面菜单](docs/images/README.md#settings)
+按 **F1** 或点右上角齿轮打开设置。这里可以单独调整小猫和鱼骨的大小、调节背景透明度、开关悬停复制和管理软件更新。「中英整句增强」「快捷键」和「桌面交互」都可上下滚动，按 Esc 逐级返回。[查看设置和桌面菜单](docs/images/README.md#settings)
 
 | 默认按键 | 功能 |
 | --- | --- |

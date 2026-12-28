@@ -1,6 +1,6 @@
-[返回首页](../README.md)　·　[下载 4.3.3.1](https://github.com/haod-lede/MiaoTranslate-Releases/releases/tag/v4.3.3.1)　·　[查看推理流程](architecture.md#sentences)
+[返回首页](../README.md)　·　[下载 4.3.4](https://github.com/haod-lede/MiaoTranslate-Releases/releases/tag/v4.3.4)　·　[查看推理流程](architecture.md#sentences)
 
-# 喵译 4.3.3.1 屏幕取词与中英翻译指南
+# 喵译 4.3.4 屏幕取词与中英翻译指南
 
 读网页时用悬停，偶尔查一处可以拖动鱼骨。写邮件时，把称呼、正文和落款一起放进面板，按 **Ctrl + Enter**。遇到需要联系前后几句的段落，面板比指针附近的一小块画面能提供更多线索。
 
@@ -143,7 +143,7 @@ Please do not send the draft until I confirm the figures.
   </tr>
 </table>
 
-1. 在 4.3.3.1 中，按 **F1** 或点右上角齿轮，选择 **中英整句增强**。
+1. 在 4.3.4 中，按 **F1** 或点右上角齿轮，选择 **中英整句增强**。
 2. 查看[模型许可](https://huggingface.co/tencent/HY-MT1.5-1.8B-GGUF/blob/265b2e615a7dc9b06c435dc878829ad99a512ba2/License.txt)，本地副本位于 `src/hy_license.txt`。协议不适用于欧盟、英国和韩国。请自行确认符合使用条件，再勾选许可并点 **下载并安装**。
 3. 安装器从 Hugging Face 和 GitHub 获取指定版本的文件。网络中断时可再次点击下载，尽量从断点继续。可返回主面板继续工作。
 4. 文件校验和本机试译成功后，下次中英整句翻译就可调用增强包。已安装时可点 **校验并试译** 再次检查，无需联网。
@@ -180,8 +180,8 @@ Get-FileHash -Algorithm SHA256 -LiteralPath '.\HY-MT1.5-1.8B.IQ4_XS.gguf', '.\ll
 
 ## 常见问题
 
-- **升级后界面没变化**　检查「设置 → 软件更新」里的版本是否为 **4.3.3.1**。如果仍是旧版，请从托盘退出喵译，确认快捷方式指向刚刚更新的目录，再重开主程序。旧版更新提示中的 **4.3.3** 是兼容版本号。
-- **看不到增强入口**　先在「设置 → 软件更新」查看版本。若连接 GitHub 失败，可在另一台电脑下载[签名更新包](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.3.1/MiaoTranslate-4.3.3.1-update.zip)，传回原电脑，在 4.0 及之后的旧版里选择「从本地更新包安装」。
+- **升级后界面没变化**　确认「设置 → 软件更新」显示 **4.3.4.0**，按 **F1** 可以看到单独调节小猫和鱼骨大小的两行控件。如果仍是旧版，请从托盘退出喵译，确认快捷方式指向刚更新的目录，再重开主程序。
+- **看不到增强入口**　先在「设置 → 软件更新」查看版本。若连接 GitHub 失败，可在另一台电脑下载[签名更新包](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.4/MiaoTranslate-4.3.4-update.zip)，传回原电脑，在 4.0 至 4.3.3.2 的旧版里选择「从本地更新包安装」。
 - **下载或导入失败**　核对磁盘空间、文件版本和目录写入权限。校验未通过的语言包不会被启用，仍可使用标准离线翻译。
 - **翻译时提示无法核对**　分句重试，保留与代词或术语有关的前一句。核对日期、金额、否定词与文件名。
 - **需要完全离线**　使用完整离线版，关闭「软件更新」中的自动检查。可以跳过增强包，也可从本地导入。翻译和取词在本机完成。
