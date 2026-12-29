@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="1188" viewBox="0 0 1160 1188" role="img" aria-labelledby="title desc">
-  <title id="title">喵译 4.3.6 如何把框选画面、文字选区和双按复制的文本译成本地结果</title>
-  <desc id="desc">WPF 桌面端将框选画面交给取词进程识别。划词通过应用提供的选区获取原文，双按复制读取最后一次复制的文本。三种方式共用本机翻译进程和结果卡。程序通过两份签名清单兼容早期版本和 4.3.4 之后的客户端。</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="1396" viewBox="0 0 1160 1396" role="img" aria-labelledby="title desc">
+  <title id="title">喵译 4.3.7 的本地翻译流程、弹窗配色与签名更新</title>
+  <desc id="desc">WPF 桌面端将框选画面交给取词进程识别。划词通过应用提供的选区获取原文，双按复制读取最后一次复制的文本。三种方式共用本机翻译进程和结果卡。桌面进程在弹窗显示前按需读取下方色块，根据亮度和透明度选择配色。程序通过两份签名清单兼容早期版本和 4.3.4 之后的客户端。</desc>
   <defs>
     <linearGradient id="bg" x1="0" x2=".8" y1="0" y2="1">
       <stop stop-color="#f2f9f7"/><stop offset="1" stop-color="#edf4f8"/>
@@ -17,9 +17,9 @@
       .num {font-weight:700;fill:#f4ffff;font-size:18px;text-anchor:middle}
     </style>
   </defs>
-  <rect width="1160" height="1188" rx="28" fill="url(#bg)"/>
-  <text class="head" x="42" y="62">从屏幕和选区到本地译文</text>
-  <text class="kind" x="1116" y="56" text-anchor="end">Windows x64　 /　 v4.3.6</text>
+  <rect width="1160" height="1396" rx="28" fill="url(#bg)"/>
+  <text class="head" x="42" y="62">从屏幕取词到翻译弹窗</text>
+  <text class="kind" x="1116" y="56" text-anchor="end">Windows x64　 /　 v4.3.7</text>
   <text class="small" x="44" y="103">图片先识别文字，已有文本可以直接翻译。结果回到桌面端，按需复制或放入面板。</text>
 
   <g>
@@ -56,7 +56,7 @@
   <text x="70" y="470" class="small">区分画面和已有文本</text>
   <circle cx="85" cy="518" r="16" fill="#13766a"/><text class="num" x="85" y="524">3</text>
   <text x="116" y="525" font-weight="600">呈现与复制</text>
-  <text x="70" y="565" class="small">结果卡支持换语言和复制</text>
+  <text x="70" y="565" class="small">翻译弹窗支持换语言和复制</text>
   <text x="70" y="598" class="small">放入面板前保护已有草稿</text>
 
   <g text-anchor="middle">
@@ -93,12 +93,33 @@
   <text class="kind" x="1090" y="711" text-anchor="end">可选子进程　/　HY-MT1.5-1.8B　·　llama.cpp</text>
   <text x="70" y="758">按需结合前文和术语生成译文。增强组件不可用时使用标准翻译。</text>
   </g>
+  <path class="link" d="M42 682H23V1063H42"/>
+  <rect class="card" x="42" y="976" width="1076" height="182" rx="20"/>
+  <text class="title" x="70" y="1018">翻译弹窗</text>
+  <text class="kind" x="1090" y="1016" text-anchor="end">桌面进程　/　外观取色只在本机内存中处理</text>
+  <path d="M70 1038H1090" stroke="#c2d9d8"/>
+  <text class="kind" x="70" y="1077">显示前取色</text>
+  <text class="small" x="70" y="1116">仅取卡片下方的少量色块</text>
+  <path class="link" d="M332 1091H380"/>
+  <text class="kind" x="410" y="1077">自适应、浅色或深色</text>
+  <text class="small" x="410" y="1116">按背景亮度与透明度选色</text>
+  <path class="link" d="M680 1091H728"/>
+  <g transform="translate(752 1055)">
+    <rect x="0" y="0" width="158" height="80" rx="13" fill="#29394a" stroke="#a0cbdc" stroke-width="2"/>
+    <rect x="173" y="0" width="158" height="80" rx="13" fill="#edf4f8" stroke="#547b91" stroke-width="2"/>
+    <text x="79" y="33" text-anchor="middle" style="fill:#b6f0de;font-size:17px">深色弹窗</text>
+    <text x="79" y="62" text-anchor="middle" style="fill:white;font-weight:600">猫 · cat</text>
+    <text x="252" y="33" text-anchor="middle" style="fill:#00695d;font-size:17px">浅色弹窗</text>
+    <text x="252" y="62" text-anchor="middle" style="fill:#183847;font-weight:600">猫 · cat</text>
+  </g>
+  <g transform="translate(0 208)">
   <rect class="card" x="42" y="976" width="1076" height="181" rx="20"/>
   <text class="kind" x="70" y="1016">版本发现</text>
-  <text class="small" x="204" y="1016">4.0 至 4.3.3.2 先通过原清单安装 4.3.4。4.3.4 和 4.3.5 通过 v2 清单升级至 4.3.6。</text>
+  <text class="small" x="204" y="1016">4.0 至 4.3.3.2 先通过原清单安装 4.3.4。4.3.4 至 4.3.6 通过 v2 清单升级至 4.3.7。</text>
   <text class="kind" x="70" y="1063">安装更新</text>
   <text class="small" x="204" y="1063">在线或本地 ZIP　→　验证签名与文件　→　备份替换　→　确认启动，失败时尝试恢复</text>
   <path d="M70 1090H1090" stroke="#c2d9d8"/>
   <text class="kind" x="70" y="1129">语言包安装</text>
   <text class="small" x="204" y="1129">用户确认许可　→　下载或本地导入　→　核对文件并试译　→　下次翻译生效</text>
+  </g>
 </svg>

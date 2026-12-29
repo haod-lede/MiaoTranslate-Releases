@@ -1,10 +1,42 @@
-[喵译首页](../../README.md)　·　[使用指南](../translation.md)　·　[技术架构](../architecture.md)　·　[下载 4.3.6](https://github.com/haod-lede/MiaoTranslate-Releases/releases/tag/v4.3.6)
+[喵译首页](../../README.md)　·　[使用指南](../translation.md)　·　[技术架构](../architecture.md)　·　[下载 4.3.7](https://github.com/haod-lede/MiaoTranslate-Releases/releases/tag/v4.3.7)
 
-# 喵译 4.3.6 界面与操作图集
+# 喵译 4.3.7 界面与操作图集
 
-[快捷翻译](#quick)　·　[小猫与鱼骨](#settings)　·　[桌面菜单](#menus)　·　[取词和复制](#smart)　·　[切换语言](#direction)　·　[检查更新](#updates)
+[翻译弹窗](#popup)　·　[快捷翻译](#quick)　·　[小猫与鱼骨](#settings)　·　[桌面菜单](#menus)　·　[取词和复制](#smart)　·　[切换语言](#direction)　·　[检查更新](#updates)
 
-主面板、快捷翻译、设置和右键菜单使用 4.3.6 正式版的界面与示例文字。各组截图采用不同的大小与透明度，方便看清变化。短语和复制示例沿用 4.3.3.1 的实际界面。部分早期动画只有两档取词范围，当前版本还可选择「智能」。
+主面板、翻译弹窗、快捷翻译、设置和右键菜单使用 4.3.7 正式版的界面与示例文字。各组截图采用不同的大小与透明度，方便看清变化。短语和复制示例沿用 4.3.3.1 的实际界面。部分早期动画只有两档取词范围，当前版本还可选择「智能」。
+
+<a id="popup"></a>
+## 同一段译文，换两种背景看看
+
+在喵译面板按 **F1 → 翻译弹窗**。下图左右两边都是默认的「自适应 · 20%」。点预览右上角的按钮，页面背景和译文卡配色会一起改变。点击任意截图可查看原图。
+
+<table>
+  <tr>
+    <td width="50%" align="center"><a href="popup-day.png"><img src="popup-day.png" width="348" alt="浅色示例背景上显示深色译文卡，背景磨砂与强化边框和阴影已开启"></a><br>浅色背景 · 深色卡片</td>
+    <td width="50%" align="center"><a href="popup-night.png"><img src="popup-night.png" width="348" alt="深色示例背景上显示浅色译文卡，透明度仍是 20%"></a><br>深色背景 · 浅色卡片</td>
+  </tr>
+</table>
+
+### 在译文上直接调
+
+<table>
+  <tr>
+    <td width="50%" align="center"><a href="popup-dark-result.png"><img src="popup-dark-result.png" width="348" alt="深色截图翻译卡显示一个关于小猫的例句和译文"></a><br>框选整句，查看原文和译文</td>
+    <td width="50%" align="center"><a href="popup-light-hover.png"><img src="popup-light-hover.png" width="348" alt="浅色悬停卡高亮 cat，译文是猫，上方可切换单词、短语、整句"></a><br>悬停在 cat 上，查看单词释义</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="50%" align="center"><a href="popup-wheel.png"><img src="popup-wheel.png" width="348" alt="弹窗左上角临时显示透明度 25%"></a><br>按住 Ctrl 向上滚一格，从 20% 调到 25%</td>
+    <td width="50%" align="center"><a href="popup-picker.png"><img src="popup-picker.png" width="348" alt="目标语言列表中显示搜索和按原文语种记忆选择的入口"></a><br>选择目标语言时，列表透明度最多为 20%</td>
+  </tr>
+</table>
+
+**背景文字太抢眼时，按住 Ctrl 向下滚。** 弹窗可以调到完全不透明。点「恢复默认」会恢复自适应配色、20% 透明度、背景磨砂、强化边框和阴影。面板、小猫和鱼骨的外观保持原样。
+
+[按场景选设置](../translation.md#popup)　·　[查看取色和配色流程](../architecture.md#popup)
 
 <a id="quick"></a>
 ## 开启悬停，再框住两行文字
@@ -170,7 +202,7 @@
 
 <table>
   <tr>
-    <td width="48%" align="center"><a href="settings-version.png"><img src="settings-version.png" width="328" alt="软件更新右侧显示 v4.3.6.0"></a></td>
+    <td width="48%" align="center"><a href="settings-version.png"><img src="settings-version.png" width="328" alt="软件更新右侧显示 v4.3.7.0"></a></td>
     <td width="52%" align="center">
       <img src="update-menu.png" width="260" alt="软件更新菜单中，自动检查已开启，空闲时自动安装已关闭"><br>
       <strong>自动检查</strong>会提示新版本。<br>要让程序在空闲时安装，请另开最后一项。
@@ -180,9 +212,9 @@
 
 按 **F1 → 软件更新**，也可以右键系统托盘图标打开「软件更新」。左图的中英整句增强已单独安装，未安装增强包也可以正常升级。
 
-- **4.3.4、4.3.5 和 4.3.6 体验版**　直接检查更新，或导入 [4.3.6 签名更新包](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.6/MiaoTranslate-4.3.6-update.zip)。
-- **4.0 至 4.3.3.2**　先安装 [4.3.4 过渡版](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.4/MiaoTranslate-4.3.4-update.zip)，重启后再检查更新或导入 4.3.6 的签名包。
+- **4.3.4 至 4.3.6 和 4.3.7 体验版**　直接检查更新，或导入 [4.3.7 签名更新包](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.7/MiaoTranslate-4.3.7-update.zip)。
+- **4.0 至 4.3.3.2**　先安装 [4.3.4 过渡版](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.4/MiaoTranslate-4.3.4-update.zip)，重启后再检查更新或导入 4.3.7 的签名包。
 
-本地安装请选择「从本地更新包安装」，直接选择 ZIP。完成后查看版本号 **v4.3.6.0**。
+本地安装请选择「从本地更新包安装」，直接选择 ZIP。完成后查看版本号 **v4.3.7.0**。
 
 [查看版本兼容和升级说明](../../README.md#download)　·　[了解签名校验和失败恢复](../architecture.md#updates)

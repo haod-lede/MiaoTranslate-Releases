@@ -11,15 +11,33 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.6/MiaoTranslate-4.3.6-Win-x64-Offline.zip"><strong>下载 4.3.6 完整离线版</strong></a>　·　
+  <a href="https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.7/MiaoTranslate-4.3.7-Win-x64-Offline.zip"><strong>下载 4.3.7 完整离线版</strong></a>　·　
   <a href="#download">更新已有版本</a>　·　
   <a href="docs/translation.md">使用指南</a>　·　
-  <a href="docs/images/README.md#quick">界面图集</a>　·　
+  <a href="docs/images/README.md#popup">界面图集</a>　·　
   <a href="docs/architecture.md">技术架构</a>
 </p>
 
+<a id="popup"></a>
+## 4.3.7　让译文从网页里浮出来
+
+**底下的字透出来，看不清译文？** 把鼠标移到翻译弹窗上，按住 **Ctrl 向下滚动**。调到 **0%** 就能完全遮住背景。想多看一点原来的页面，按住 **Ctrl 向上滚动**。
+
+<table>
+  <tr>
+    <td width="50%" align="center"><a href="docs/images/popup-day.png"><img src="docs/images/popup-day.png" width="348" alt="在浅色页面预览深色译文卡，弹窗透明度为 20%"></a><br>浅色页面上，深色卡片衬出白字</td>
+    <td width="50%" align="center"><a href="docs/images/popup-night.png"><img src="docs/images/popup-night.png" width="348" alt="在深色页面预览浅色译文卡，弹窗透明度为 20%"></a><br>深色页面上，浅色卡片衬出深色文字</td>
+  </tr>
+</table>
+
+在面板按 **F1 → 翻译弹窗**。点预览区右上角切换背景，试试自适应、浅色或深色。默认透明度 **20%**，可在 **0% 到 80%** 之间调整。开启「背景磨砂」可以柔化底下的图案，「强化边框和阴影」让卡片边缘更清楚。
+
+悬停、鱼骨、截图、划词和双按复制共用这套弹窗外观。**面板、小猫、鱼骨各自的透明度保持不变。**
+
+[怎么调最清楚](docs/translation.md#popup)　·　[查看设置与译文实图](docs/images/README.md#popup)　·　[4.3.7 更新说明](https://github.com/haod-lede/MiaoTranslate-Releases/releases/tag/v4.3.7)
+
 <a id="quick"></a>
-## 4.3.6　框住文字，松开即译
+## 框住文字，松开即译
 
 按 **Ctrl + Alt + H** 开启悬停翻译。在网页或文档里，按住鼠标左键从文字左上角拖到右下角，松开就能看到译文。反向拖动也可以。下图是同一段英文框选前后的效果。
 
@@ -42,27 +60,27 @@
 
 **想正常拖动文件或图片？** 按住 **Shift** 再拖动，可以临时跳过直接框选。常用绘图软件时，可以在 **F1 → 快捷翻译** 关闭「直接框选翻译」，保留悬停查词和手动截图。截图快捷键、划词和双按复制也能分别开关。
 
-[跟着例句试一次](docs/translation.md#quick)　·　[查看四个开关](docs/images/README.md#quick)　·　[4.3.6 更新说明](https://github.com/haod-lede/MiaoTranslate-Releases/releases/tag/v4.3.6)
+[跟着例句试一次](docs/translation.md#quick)　·　[查看四个开关](docs/images/README.md#quick)
 
 <a id="download"></a>
 ## 下载与升级
 
-**已经安装喵译？** 先保存面板里的文字，按 **F1 → 软件更新 → 检查更新**。更新会重启程序，保留设置、词典、模型和已安装的中英整句增强包。升级成功后，软件更新处显示 **v4.3.6.0**。
+**已经安装喵译？** 先保存面板里的文字，按 **F1 → 软件更新 → 检查更新**。更新会重启程序，保留设置、词典、模型和已安装的中英整句增强包。升级成功后，软件更新处显示 **v4.3.7.0**。
 
 | 当前情况 | 选择文件 | 操作 |
 | --- | --- | --- |
-| 第一次安装 | [4.3.6 完整离线版 · 约 953 MB](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.6/MiaoTranslate-4.3.6-Win-x64-Offline.zip) | 全部解压到新的可写目录，双击 `MiaoTranslate.exe`。包含基础模型、运行环境、OCR 和词典 |
-| 已用 4.3.4、4.3.5 或 4.3.6 体验版 | [4.3.6 签名更新包 · 8.37 MB](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.6/MiaoTranslate-4.3.6-update.zip) | 可直接升级。手动安装时，在「从本地更新包安装」中选中原 ZIP，无需解压 |
-| 已用 4.0 至 4.3.3.2，含预览版 | [第一步，4.3.4 过渡包](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.4/MiaoTranslate-4.3.4-update.zip) → [第二步，4.3.6 更新包](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.6/MiaoTranslate-4.3.6-update.zip) | 先装 4.3.4，重启后再检查一次。离线时依次导入这两个 ZIP |
-| 希望由 AI 助手协助安装 | [4.3.6 AI 安装包 · 43.78 MB](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.6/MiaoTranslate-4.3.6-Win-x64-AI.zip) | 解压后让助手阅读 `START_HERE.md`。首次安装还需从 Hugging Face 和 PyPI 下载约 1.05 GB 依赖 |
+| 第一次安装 | [4.3.7 完整离线版 · 约 953 MB](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.7/MiaoTranslate-4.3.7-Win-x64-Offline.zip) | 全部解压到新的可写目录，双击 `MiaoTranslate.exe`。包含基础模型、运行环境、OCR 和词典 |
+| 已用 4.3.4 至 4.3.6 或 4.3.7 体验版 | [4.3.7 签名更新包 · 8.38 MB](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.7/MiaoTranslate-4.3.7-update.zip) | 可直接升级。手动安装时，在「从本地更新包安装」中选中原 ZIP，无需解压 |
+| 已用 4.0 至 4.3.3.2，含预览版 | [第一步，4.3.4 过渡包](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.4/MiaoTranslate-4.3.4-update.zip) → [第二步，4.3.7 更新包](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.7/MiaoTranslate-4.3.7-update.zip) | 先装 4.3.4，重启后再检查一次。离线时依次导入这两个 ZIP |
+| 希望由 AI 助手协助安装 | [4.3.7 AI 安装包 · 43.78 MB](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.7/MiaoTranslate-4.3.7-Win-x64-AI.zip) | 解压后让助手阅读 `START_HERE.md`。首次安装还需从 Hugging Face 和 PyPI 下载约 1.05 GB 依赖 |
 
 **自动更新怎么开？** 「软件更新」中的「自动检查更新」默认开启。需要无人操作时安装，请另外打开「空闲时自动安装」。程序会在满足空闲条件时重启。[核对版本和两个开关](docs/images/README.md#updates)
 
 **为什么会先看到 4.3.4？** 这个版本完成更新签名密钥的交接，旧客户端需要它才能验证后续更新。两份 JSON 清单由客户端自动读取，无需手动下载。[查看两条更新路径](docs/architecture.md#updates)
 
-**3.9 及更早版本**　请从托盘退出并备份原目录，推荐在新目录解压完整离线版。3.9 如需沿用原目录，请先用 [4.3.4 校验表](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.4/SHA256SUMS.txt) 核对过渡包，再将过渡包解压到备份好的原程序目录并替换同名文件。启动 4.3.4 后，通过「软件更新」安装 4.3.6。
+**3.9 及更早版本**　请从托盘退出并备份原目录，推荐在新目录解压完整离线版。3.9 如需沿用原目录，请先用 [4.3.4 校验表](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.4/SHA256SUMS.txt) 核对过渡包，再将过渡包解压到备份好的原程序目录并替换同名文件。启动 4.3.4 后，通过「软件更新」安装 4.3.7。
 
-[4.3.6 文件校验表](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.6/SHA256SUMS.txt)　·　[如何核对文件](docs/architecture.md#verify)　·　[所有版本](https://github.com/haod-lede/MiaoTranslate-Releases/releases)
+[4.3.7 文件校验表](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.7/SHA256SUMS.txt)　·　[如何核对文件](docs/architecture.md#verify)　·　[所有版本](https://github.com/haod-lede/MiaoTranslate-Releases/releases)
 
 - **运行环境**　Windows 10 / 11 x64、.NET Framework 4.8、[Visual C++ x64 运行库](https://aka.ms/vc14/vc_redist.x64.exe)。建议预留 3 GB，保留 `model`、`runtime`、`src` 和主程序的相对位置。
 - **可选语言包**　中英整句增强需另下载约 1.07 GB，建议额外预留 1.3 GB。仅在用户确认后安装，支持暂停续传和本地导入。[模型许可](https://huggingface.co/tencent/HY-MT1.5-1.8B-GGUF/blob/265b2e615a7dc9b06c435dc878829ad99a512ba2/License.txt)有适用地区限制，请先阅读。
@@ -156,7 +174,7 @@
 - **鱼骨取词**　把鱼骨拖到文字上，看到水波再松手。拖到空白处能停放，用右键或按住 Ctrl 拖动可只换位置。也可以把鱼骨喂给小猫。
 - **悬停翻译**　停在文字上就能看译文。开启后鱼骨暂时隐藏，用快捷键关闭悬停后，鱼骨立即出现。鱼骨和悬停共用「单词 / 智能 / 整句」设置。悬停翻译保留面板草稿。
 
-在面板按 **F1** 或点齿轮，分别调整「小猫大小」和「鱼骨大小」，范围都是 **40%～100%**。点「还原」只恢复当前一项。「背景透明度」只调面板，小猫和鱼骨的透明度在「贴边与透明度」里单独调整。设置页可滚动，按 **Esc** 逐级返回。[查看设置和桌面菜单](docs/images/README.md#settings)
+在面板按 **F1** 或点齿轮，分别调整「小猫大小」和「鱼骨大小」，范围都是 **40%～100%**。点「还原」只恢复当前一项。「面板背景透明度」只调面板，小猫和鱼骨的透明度在「贴边与透明度」里单独调整。设置页可滚动，按 **Esc** 逐级返回。[查看设置和桌面菜单](docs/images/README.md#settings)
 
 | 默认按键 | 功能 |
 | --- | --- |
@@ -169,7 +187,7 @@
 | <kbd>Ctrl</kbd> + 拖动 | 只移动小猫或鱼骨，拖到屏幕边缘可贴边 |
 | <kbd>Ctrl</kbd> + <kbd>C</kbd> | 有选区时复制所选。在显示快捷键的悬停卡片上，无选区时复制整段译文 |
 | <kbd>Ctrl</kbd> + <kbd>Enter</kbd> | 翻译面板里的文字 |
-| <kbd>Ctrl</kbd> + 滚轮 | 在面板内调整背景透明度 |
+| <kbd>Ctrl</kbd> + 滚轮 | 在面板上调面板背景，在译文卡上单独调弹窗透明度 |
 | <kbd>Esc</kbd> | 返回上一级，或收起主面板。完全退出请用托盘菜单 |
 
 全局快捷键被其他程序占用时，请到「设置 → 快捷键」查看实际组合。
@@ -177,11 +195,12 @@
 ## 离线、更新与使用范围
 
 - **本地处理**　悬停查词读取指针附近的画面，框选读取选框内的图像。划词通过应用提供的选区取字，双按复制读取最后一次复制的文本。喵译不保存截图或翻译历史。收起面板仍保留当前文字，点垃圾桶图标可清空。卡片记住的语言偏好只含语言代码。
+- **弹窗取色**　为了选色和磨砂，弹窗显示前会从下方区域读取少量色块，仅在本机内存中处理。想关闭外观取色，可固定为浅色或深色，并关闭磨砂。[了解取色范围](docs/architecture.md#popup)
 - **更新可选**　默认会从 GitHub 检查版本，安装前先询问。「空闲时自动安装」可单独开启。需完全离线时，在「软件更新」关闭自动检查并跳过在线下载。更新会重启程序，请先保存当前文字。
 - **语言覆盖**　面板提供 202 个语言、方言和文字变体选项。自动检测和屏幕识别覆盖其中一部分。遇到混排、同形词或小字号，可指定源语言或改用面板输入。重要译文请人工复核。
 
 ## 技术与资源
 
-[技术架构](docs/architecture.md) 介绍[截图、划词与剪贴板的处理流程](docs/architecture.md#quick)、取词与翻译进程、卡片缓存、[贴边与全屏判断](docs/architecture.md#comfort)，以及[如何校验更新和恢复文件](docs/architecture.md#updates)。[查看架构图](docs/images/architecture.svg)　·　[交互图集](docs/images/README.md)　·　[发行版验证和已知限制](docs/architecture.md#verify)
+[技术架构](docs/architecture.md) 介绍[翻译弹窗的配色与磨砂](docs/architecture.md#popup)、[截图、划词与剪贴板的处理流程](docs/architecture.md#quick)、取词与翻译进程、卡片缓存、[贴边与全屏判断](docs/architecture.md#comfort)，以及[如何校验更新和恢复文件](docs/architecture.md#updates)。[查看架构图](docs/images/architecture.svg)　·　[交互图集](docs/images/README.md)　·　[发行版验证和已知限制](docs/architecture.md#verify)
 
 主模型为 [NLLB-200 distilled 600M](https://huggingface.co/facebook/nllb-200-distilled-600M)，随包附 CC BY-NC 4.0 许可。可选增强使用 [HY-MT1.5-1.8B 的第三方量化版](https://huggingface.co/mradermacher/HY-MT1.5-1.8B-GGUF/blob/5ac5963516752d22fd3955e19500cb9268be3f7f/HY-MT1.5-1.8B.IQ4_XS.gguf) 和 [llama.cpp](https://github.com/ggml-org/llama.cpp/releases/tag/b13683)。两者独立下载，原文和屏幕图像不随下载发送。组件许可和来源见程序目录内的 `README.md`、`model/SOURCES-*.md` 及 `src/hy_sources.txt`。喵译由 haod-lede 独立发布，腾讯未参与、赞助或背书。
