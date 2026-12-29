@@ -6,38 +6,67 @@
 
 <p align="center">
   <strong>给 Windows 桌面养一只会翻译的小猫</strong><br>
-  按住快捷键查一个词，拖动鱼骨读一句话，或把整段文字粘进面板。翻译和屏幕识别都在本机完成。<br>
+  悬停查词，框选读整段，双按复制看译文。屏幕识别和翻译都在本机完成。<br>
   Windows 10 / 11 x64　·　离线翻译与屏幕识别　·　个人非商业试用
 </p>
 
 <p align="center">
-  <a href="https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.5/MiaoTranslate-4.3.5-Win-x64-Offline.zip"><strong>下载 4.3.5 完整离线版</strong></a>　·　
-  <a href="#download">已有喵译，怎样升级</a>　·　
+  <a href="https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.6/MiaoTranslate-4.3.6-Win-x64-Offline.zip"><strong>下载 4.3.6 完整离线版</strong></a>　·　
+  <a href="#download">更新已有版本</a>　·　
   <a href="docs/translation.md">使用指南</a>　·　
-  <a href="docs/images/README.md#settings">界面图集</a>　·　
+  <a href="docs/images/README.md#quick">界面图集</a>　·　
   <a href="docs/architecture.md">技术架构</a>
 </p>
 
-## 4.3.5　让小猫贴边，鱼骨留在手边
+<a id="quick"></a>
+## 4.3.6　框住文字，松开即译
 
-想偶尔查个词，按住 **Ctrl + Alt + 空格**，把鼠标停在文字上。看完松手，就回到原来的模式。想连续阅读，用 **Ctrl + Alt + H** 开启悬停，再按一次回到鱼骨取词。
+按 **Ctrl + Alt + H** 开启悬停翻译。在网页或文档里，按住鼠标左键从文字左上角拖到右下角，松开就能看到译文。反向拖动也可以。下图是同一段英文框选前后的效果。
 
 <table>
   <tr>
-    <td width="48%" align="center">
-      <a href="docs/images/comfort-4.3.5.png"><img src="docs/images/comfort-4.3.5.png" width="420" alt="贴边与透明度。小猫透明度 30%，开启贴边。鱼骨透明度 55%，开启五秒后淡化"></a>
-    </td>
-    <td width="52%">
-      <p><strong>在面板按 F1 → 贴边与透明度</strong></p>
-      <p>想让小猫只露出耳朵？打开小猫的「自动贴边」，按住 Ctrl 拖到屏幕边缘，松手后移开鼠标。靠近猫耳就能展开。</p>
-      <p>鱼骨可以关掉贴边，留在你习惯的位置。把它的透明度调到 55%，打开「5 秒后淡化」，靠近时就会重新变清晰。</p>
-      <p><img src="docs/images/edge-ears.png" width="76" alt="收在屏幕底边的猫耳">　<img src="docs/images/edge-fish.png" width="48" alt="收在屏幕底边的鱼骨"></p>
-      <p><strong>全屏免打扰</strong>　全屏播放时，桌面工具和置顶面板暂时隐藏，取词暂停。退出全屏后，原来的工具和面板草稿还在。</p>
-    </td>
+    <td width="50%" align="center"><a href="docs/images/quick-frame.png"><img src="docs/images/quick-frame.png" width="420" alt="用浅绿色矩形框住 Please close the door. 和 Good morning! 两行英文"></a></td>
+    <td width="50%" align="center"><a href="docs/images/quick-ocr.png"><img src="docs/images/quick-ocr.png" width="420" alt="松开鼠标后显示两行译文，请关闭门。早上好！"></a></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>斜向拖动</strong>　框住两行完整的文字</td>
+    <td align="center"><strong>松开左键</strong>　看译文、换语言或放入面板</td>
   </tr>
 </table>
 
-[跟着示例分别设置小猫和鱼骨](docs/translation.md#comfort)　·　[查看右键菜单与快捷键](docs/images/README.md#settings)　·　[4.3.5 更新说明](https://github.com/haod-lede/MiaoTranslate-Releases/releases/tag/v4.3.5)
+| 你正在看什么 | 操作 |
+| --- | --- |
+| 图片、视频字幕、扫描件 | 点面板的 **截图翻译**，或按 **Ctrl + Alt + S**。框选后松开，按 **Esc** 或右键取消 |
+| 网页里的一句话 | 悬停开启时沿一行选字，或双击选词，点旁边的 <img src="docs/images/quick-button.png" width="70" alt="翻译按钮">。应用需要支持读取选区 |
+| 可以复制的一段话 | 在同一窗口按住 **Ctrl**，快速按两次 **C**。普通复制一次不会触发翻译 |
+
+**想正常拖动文件或图片？** 按住 **Shift** 再拖动，可以临时跳过直接框选。常用绘图软件时，可以在 **F1 → 快捷翻译** 关闭「直接框选翻译」，保留悬停查词和手动截图。截图快捷键、划词和双按复制也能分别开关。
+
+[跟着例句试一次](docs/translation.md#quick)　·　[查看四个开关](docs/images/README.md#quick)　·　[4.3.6 更新说明](https://github.com/haod-lede/MiaoTranslate-Releases/releases/tag/v4.3.6)
+
+<a id="download"></a>
+## 下载与升级
+
+**已经安装喵译？** 先保存面板里的文字，按 **F1 → 软件更新 → 检查更新**。更新会重启程序，保留设置、词典、模型和已安装的中英整句增强包。升级成功后，软件更新处显示 **v4.3.6.0**。
+
+| 当前情况 | 选择文件 | 操作 |
+| --- | --- | --- |
+| 第一次安装 | [4.3.6 完整离线版 · 约 953 MB](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.6/MiaoTranslate-4.3.6-Win-x64-Offline.zip) | 全部解压到新的可写目录，双击 `MiaoTranslate.exe`。包含基础模型、运行环境、OCR 和词典 |
+| 已用 4.3.4、4.3.5 或 4.3.6 体验版 | [4.3.6 签名更新包 · 8.37 MB](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.6/MiaoTranslate-4.3.6-update.zip) | 可直接升级。手动安装时，在「从本地更新包安装」中选中原 ZIP，无需解压 |
+| 已用 4.0 至 4.3.3.2，含预览版 | [第一步，4.3.4 过渡包](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.4/MiaoTranslate-4.3.4-update.zip) → [第二步，4.3.6 更新包](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.6/MiaoTranslate-4.3.6-update.zip) | 先装 4.3.4，重启后再检查一次。离线时依次导入这两个 ZIP |
+| 希望由 AI 助手协助安装 | [4.3.6 AI 安装包 · 43.78 MB](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.6/MiaoTranslate-4.3.6-Win-x64-AI.zip) | 解压后让助手阅读 `START_HERE.md`。首次安装还需从 Hugging Face 和 PyPI 下载约 1.05 GB 依赖 |
+
+**自动更新怎么开？** 「软件更新」中的「自动检查更新」默认开启。需要无人操作时安装，请另外打开「空闲时自动安装」。程序会在满足空闲条件时重启。[核对版本和两个开关](docs/images/README.md#updates)
+
+**为什么会先看到 4.3.4？** 这个版本完成更新签名密钥的交接，旧客户端需要它才能验证后续更新。两份 JSON 清单由客户端自动读取，无需手动下载。[查看两条更新路径](docs/architecture.md#updates)
+
+**3.9 及更早版本**　请从托盘退出并备份原目录，推荐在新目录解压完整离线版。3.9 如需沿用原目录，请先用 [4.3.4 校验表](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.4/SHA256SUMS.txt) 核对过渡包，再将过渡包解压到备份好的原程序目录并替换同名文件。启动 4.3.4 后，通过「软件更新」安装 4.3.6。
+
+[4.3.6 文件校验表](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.6/SHA256SUMS.txt)　·　[如何核对文件](docs/architecture.md#verify)　·　[所有版本](https://github.com/haod-lede/MiaoTranslate-Releases/releases)
+
+- **运行环境**　Windows 10 / 11 x64、.NET Framework 4.8、[Visual C++ x64 运行库](https://aka.ms/vc14/vc_redist.x64.exe)。建议预留 3 GB，保留 `model`、`runtime`、`src` 和主程序的相对位置。
+- **可选语言包**　中英整句增强需另下载约 1.07 GB，建议额外预留 1.3 GB。仅在用户确认后安装，支持暂停续传和本地导入。[模型许可](https://huggingface.co/tencent/HY-MT1.5-1.8B-GGUF/blob/265b2e615a7dc9b06c435dc878829ad99a512ba2/License.txt)有适用地区限制，请先阅读。
+- **仓库内容**　这里提供发行版、说明和配图。GitHub 的 **Code → Download ZIP** 和 **Source code** 只含仓库文件。运行程序请从上方选择安装包。
 
 ## *take off* 有两种读法
 
@@ -61,28 +90,6 @@
 3. **切换和复制**　点卡片上的「整句」看完整译文。拖选原文或译文，也可以双击选词。点「复制所选」或按 **Ctrl + C**。没有选区时点「复制」可取走整段译文。
 
 [查看新版界面](docs/images/README.md#smart)　·　[试试中间隔着几个词的短语](docs/translation.md#smart)　·　[了解如何选义](docs/architecture.md#smart)
-
-<a id="download"></a>
-## 下载与升级
-
-**已经安装喵译？** 先保存面板里的文字，按 **F1 → 软件更新 → 检查更新**。更新会重启程序，保留设置、词典、模型和已安装的中英整句增强包。升级成功后，软件更新处显示 **v4.3.5.0**。
-
-| 当前情况 | 选择文件 | 操作 |
-| --- | --- | --- |
-| 第一次安装 | [4.3.5 完整离线版 · 约 953 MB](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.5/MiaoTranslate-4.3.5-Win-x64-Offline.zip) | 全部解压到新的可写目录，双击 `MiaoTranslate.exe`。包含基础模型、运行环境、OCR 和词典 |
-| 已用 4.3.4 或 4.3.5 体验版 | [4.3.5 签名更新包 · 8.35 MB](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.5/MiaoTranslate-4.3.5-update.zip) | 可直接升级。手动安装时，在「从本地更新包安装」中选中原 ZIP，无需解压 |
-| 已用 4.0 至 4.3.3.2，含预览版 | [第一步，4.3.4 过渡包](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.4/MiaoTranslate-4.3.4-update.zip) → [第二步，4.3.5 更新包](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.5/MiaoTranslate-4.3.5-update.zip) | 先装 4.3.4，重启后再检查一次。离线时依次导入这两个 ZIP |
-| 希望由 AI 助手协助安装 | [4.3.5 AI 安装包 · 43.75 MB](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.5/MiaoTranslate-4.3.5-Win-x64-AI.zip) | 解压后让助手阅读 `START_HERE.md`。首次安装还需从 Hugging Face 和 PyPI 下载约 1.05 GB 依赖 |
-
-**为什么会先看到 4.3.4？** 这个版本完成更新签名密钥的交接，旧客户端需要它才能验证后续更新。两份 JSON 清单由客户端自动读取，无需手动下载。[查看两条更新路径](docs/architecture.md#updates)
-
-**3.9 及更早版本**　请从托盘退出并备份原目录，推荐在新目录解压完整离线版。3.9 如需沿用原目录，请先用 [4.3.4 校验表](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.4/SHA256SUMS.txt) 核对过渡包，再将过渡包解压到备份好的原程序目录并替换同名文件。启动 4.3.4 后，通过「软件更新」安装 4.3.5。
-
-[4.3.5 文件校验表](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.5/SHA256SUMS.txt)　·　[如何核对文件](docs/architecture.md#verify)　·　[所有版本](https://github.com/haod-lede/MiaoTranslate-Releases/releases)
-
-- **运行环境**　Windows 10 / 11 x64、.NET Framework 4.8、[Visual C++ x64 运行库](https://aka.ms/vc14/vc_redist.x64.exe)。建议预留 3 GB，保留 `model`、`runtime`、`src` 和主程序的相对位置。
-- **可选语言包**　中英整句增强需另下载约 1.07 GB，建议额外预留 1.3 GB。仅在用户确认后安装，支持暂停续传和本地导入。[模型许可](https://huggingface.co/tencent/HY-MT1.5-1.8B-GGUF/blob/265b2e615a7dc9b06c435dc878829ad99a512ba2/License.txt)有适用地区限制，请先阅读。
-- **仓库内容**　这里提供发行版、说明和配图。GitHub 的 **Code → Download ZIP** 和 **Source code** 只含仓库文件。运行程序请从上方选择安装包。
 
 ## 指向哪里，就读哪里
 
@@ -118,7 +125,28 @@
 
 [复制两组例句亲自试试](docs/translation.md#context)　·　[查看中英整句增强的安装方式](docs/translation.md#setup)
 
-## 桌面上的三种用法
+## 让小猫贴边，鱼骨留在手边
+
+想偶尔查个词，按住 **Ctrl + Alt + 空格**，把鼠标停在文字上。看完松手，就回到原来的模式。想连续阅读，用 **Ctrl + Alt + H** 开启悬停，再按一次回到鱼骨取词。
+
+<table>
+  <tr>
+    <td width="48%" align="center">
+      <a href="docs/images/comfort.png"><img src="docs/images/comfort.png" width="420" alt="贴边与透明度。小猫透明度 30%，开启贴边。鱼骨透明度 55%，开启五秒后淡化"></a>
+    </td>
+    <td width="52%">
+      <p><strong>在面板按 F1 → 贴边与透明度</strong></p>
+      <p>想让小猫只露出耳朵？打开小猫的「自动贴边」，按住 Ctrl 拖到屏幕边缘，松手后移开鼠标。靠近猫耳就能展开。</p>
+      <p>鱼骨可以关掉贴边，留在你习惯的位置。把它的透明度调到 55%，打开「5 秒后淡化」，靠近时就会重新变清晰。</p>
+      <p><img src="docs/images/edge-ears.png" width="76" alt="收在屏幕底边的猫耳">　<img src="docs/images/edge-fish.png" width="48" alt="收在屏幕底边的鱼骨"></p>
+      <p><strong>全屏免打扰</strong>　全屏播放时，桌面工具和置顶面板暂时隐藏，取词暂停。退出全屏后，原来的工具和面板草稿还在。</p>
+    </td>
+  </tr>
+</table>
+
+[跟着示例分别设置小猫和鱼骨](docs/translation.md#comfort)　·　[查看右键菜单与快捷键](docs/images/README.md#settings)
+
+## 小猫、鱼骨与悬停
 
 <p align="center">
   <img src="docs/images/motion.gif" width="790" alt="点击透明滑条切换桌面模式，鱼骨游到文字上后展开水波">
@@ -135,6 +163,9 @@
 | <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>M</kbd> | 显示并唤醒小猫 |
 | <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>空格</kbd> | 按住临时悬停翻译，松开回到原模式 |
 | <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>H</kbd> | 切换常驻悬停和鱼骨取词 |
+| <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>S</kbd> | 开始截图翻译。再按一次可以退出框选 |
+| <kbd>Ctrl</kbd> + <kbd>C</kbd> 连按两次 | 翻译同一窗口复制的文本 |
+| <kbd>Shift</kbd> + 拖动 | 本次跳过悬停直接框选 |
 | <kbd>Ctrl</kbd> + 拖动 | 只移动小猫或鱼骨，拖到屏幕边缘可贴边 |
 | <kbd>Ctrl</kbd> + <kbd>C</kbd> | 有选区时复制所选。在显示快捷键的悬停卡片上，无选区时复制整段译文 |
 | <kbd>Ctrl</kbd> + <kbd>Enter</kbd> | 翻译面板里的文字 |
@@ -145,12 +176,12 @@
 
 ## 离线、更新与使用范围
 
-- **本地处理**　取词时只读取指针附近的小块画面，不保存截图或翻译历史。收起面板仍保留当前文字，点垃圾桶图标可清空。卡片记住的语言偏好只含语言代码。
+- **本地处理**　悬停查词读取指针附近的画面，框选读取选框内的图像。划词通过应用提供的选区取字，双按复制读取最后一次复制的文本。喵译不保存截图或翻译历史。收起面板仍保留当前文字，点垃圾桶图标可清空。卡片记住的语言偏好只含语言代码。
 - **更新可选**　默认会从 GitHub 检查版本，安装前先询问。「空闲时自动安装」可单独开启。需完全离线时，在「软件更新」关闭自动检查并跳过在线下载。更新会重启程序，请先保存当前文字。
 - **语言覆盖**　面板提供 202 个语言、方言和文字变体选项。自动检测和屏幕识别覆盖其中一部分。遇到混排、同形词或小字号，可指定源语言或改用面板输入。重要译文请人工复核。
 
 ## 技术与资源
 
-[技术架构](docs/architecture.md) 介绍取词与翻译进程、卡片缓存、[贴边与全屏判断](docs/architecture.md#comfort)，以及[如何校验更新和恢复文件](docs/architecture.md#updates)。[查看架构图](docs/images/architecture.svg)　·　[交互图集](docs/images/README.md)　·　[发行版验证和已知限制](docs/architecture.md#verify)
+[技术架构](docs/architecture.md) 介绍[截图、划词与剪贴板的处理流程](docs/architecture.md#quick)、取词与翻译进程、卡片缓存、[贴边与全屏判断](docs/architecture.md#comfort)，以及[如何校验更新和恢复文件](docs/architecture.md#updates)。[查看架构图](docs/images/architecture.svg)　·　[交互图集](docs/images/README.md)　·　[发行版验证和已知限制](docs/architecture.md#verify)
 
 主模型为 [NLLB-200 distilled 600M](https://huggingface.co/facebook/nllb-200-distilled-600M)，随包附 CC BY-NC 4.0 许可。可选增强使用 [HY-MT1.5-1.8B 的第三方量化版](https://huggingface.co/mradermacher/HY-MT1.5-1.8B-GGUF/blob/5ac5963516752d22fd3955e19500cb9268be3f7f/HY-MT1.5-1.8B.IQ4_XS.gguf) 和 [llama.cpp](https://github.com/ggml-org/llama.cpp/releases/tag/b13683)。两者独立下载，原文和屏幕图像不随下载发送。组件许可和来源见程序目录内的 `README.md`、`model/SOURCES-*.md` 及 `src/hy_sources.txt`。喵译由 haod-lede 独立发布，腾讯未参与、赞助或背书。

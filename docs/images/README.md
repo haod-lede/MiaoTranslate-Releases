@@ -1,10 +1,45 @@
-[喵译首页](../../README.md)　·　[使用指南](../translation.md)　·　[技术架构](../architecture.md)　·　[下载 4.3.5](https://github.com/haod-lede/MiaoTranslate-Releases/releases/tag/v4.3.5)
+[喵译首页](../../README.md)　·　[使用指南](../translation.md)　·　[技术架构](../architecture.md)　·　[下载 4.3.6](https://github.com/haod-lede/MiaoTranslate-Releases/releases/tag/v4.3.6)
 
-# 喵译 4.3.5 界面与操作图集
+# 喵译 4.3.6 界面与操作图集
 
-[小猫与鱼骨](#settings)　·　[桌面菜单](#menus)　·　[取词和复制](#smart)　·　[切换语言](#direction)　·　[检查更新](#updates)
+[快捷翻译](#quick)　·　[小猫与鱼骨](#settings)　·　[桌面菜单](#menus)　·　[取词和复制](#smart)　·　[切换语言](#direction)　·　[检查更新](#updates)
 
-设置、快捷键、右键菜单与贴边图标来自 4.3.5 正式版。短语和复制示例沿用 4.3.3.1 的实际界面。部分早期动画只有两档取词范围，当前版本还可选择「智能」。
+主面板、快捷翻译、设置和右键菜单使用 4.3.6 正式版的界面与示例文字。各组截图采用不同的大小与透明度，方便看清变化。短语和复制示例沿用 4.3.3.1 的实际界面。部分早期动画只有两档取词范围，当前版本还可选择「智能」。
+
+<a id="quick"></a>
+## 开启悬停，再框住两行文字
+
+| ① 找到「快捷翻译」 | ② 打开悬停翻译 | ③ 确认悬停已开启 |
+| :---: | :---: | :---: |
+| [![设置首页中的快捷翻译](settings.png)](settings.png) | [![截图快捷键、直接框选、划词翻译和双按复制四个开关](quick-settings.png)](quick-settings.png) | [![悬停已开启，中间的按钮变为关闭悬停，回到鱼骨](quick-hover.png)](quick-hover.png) |
+| 在主面板按 **F1** | 点「开启悬停翻译」 | 看见「关闭悬停，回到鱼骨」就可以去框选了 |
+
+| 按住左键，沿对角线拖出矩形 | 松开鼠标，读译文 |
+| :---: | :---: |
+| [![浅绿色框内是 Please close the door. 和 Good morning!](quick-frame.png)](quick-frame.png) | [![截图翻译卡片显示请关闭门和早上好](quick-ocr.png)](quick-ocr.png) |
+| 上下各留一点空白，把字框完整 | 点目标语言可以重译。点「放入面板」继续编辑 |
+
+### 图片会跟着鼠标跑时
+
+<table>
+  <tr>
+    <td width="43%" align="center"><a href="panel.png"><img src="panel.png" width="355" alt="主面板原文框下方有截图翻译按钮"></a></td>
+    <td width="57%">
+      <p>点主面板原文框下方的「截图翻译」，也可以按 <strong>Ctrl + Alt + S</strong>。这时可以在图片上画框。</p>
+      <a href="quick-manual.png"><img src="quick-manual.png" width="450" alt="手动截图出现拖动框选文字提示，提示右侧带关闭按钮"></a>
+      <p>拖出有效矩形后面板才暂时让开。按 <strong>Esc</strong>、点鼠标右键、点提示旁的 <strong>×</strong> 或再按一次截图快捷键都能取消。</p>
+    </td>
+  </tr>
+</table>
+
+### 一句话或一个词
+
+| 横向划词 | 双按复制 |
+| :---: | :---: |
+| 开启悬停后选中「今天的天气很好。」，点 <img src="quick-button.png" width="70" alt="翻译"> | 选中 **cat**，保持在同一窗口，按住 **Ctrl** 连按两次 **C** |
+| [![划词结果，今天的天气很好译为 The weather today is very nice.](quick-selection.png)](quick-selection.png) | [![剪贴板翻译结果，cat 译为猫](quick-copy.png)](quick-copy.png) |
+
+划词按钮依赖应用提供的选区。看不到按钮时，可以用双按复制或手动截图。[跟着示例练习](../translation.md#quick)　·　[查看快捷翻译的实现](../architecture.md#quick)
 
 <a id="settings"></a>
 ## 小猫与鱼骨，各调各的
@@ -13,7 +48,7 @@
 
 | 第一步，分别调整大小 | 第二步，决定放在哪里、多久淡化 |
 | :---: | :---: |
-| [![小猫大小 50%，鱼骨大小 60%，面板背景透明度 80%](settings.png)](settings.png) | [![小猫只开启自动贴边，鱼骨只开启五秒后淡化，两个工具的透明度也不同](comfort-4.3.5.png)](comfort-4.3.5.png) |
+| [![小猫大小 50%，鱼骨大小 60%，面板背景透明度 80%](sizes.png)](sizes.png) | [![小猫只开启自动贴边，鱼骨只开启五秒后淡化，两个工具的透明度也不同](comfort.png)](comfort.png) |
 | 用 **−** 或 **+** 调整 40%～100%。点「还原」只恢复当前一行 | 透明度越高，图案越淡。靠近时恢复清晰。面板背景另行调节 |
 
 ### 收起后，从边缘找回来
@@ -28,7 +63,9 @@
 
 | 快捷键 | 桌面交互 | 全屏与退出 |
 | :---: | :---: | :---: |
-| ![显示小猫唤醒、常驻和临时悬停的快捷键](shortcuts.png) | ![怎样切换模式、喂食和贴边](desktop-guide.png) | ![桌面交互页下半部分的全屏免打扰和退出说明](desktop-guide-end.png) |
+| ![快捷键页列出唤醒、悬停、截图和剪贴板操作](shortcuts.png) | ![怎样切换模式、喂食和贴边](desktop-guide.png) | ![桌面交互页下半部分的全屏免打扰和退出说明](desktop-guide-end.png) |
+
+[快捷键页下半部分](shortcuts-panel.png)列出复制所选、切换滑条、调节透明度和设置翻页等操作。
 
 临时按住组合键查词，松开即恢复。连续阅读用 **Ctrl + Alt + H**，关闭后恢复鱼骨。实际按键以「快捷键」页为准。按 **Esc** 返回。全屏时如需继续取词，可在「贴边与透明度」关闭「全屏免打扰」。
 
@@ -39,10 +76,10 @@
 
 | 右键小猫 | 右键鱼骨 |
 | :---: | :---: |
-| <img src="desktop-menu.png" width="254" alt="小猫菜单含小猫大小、自动贴边、透明度与淡化"> | <img src="fish-menu.png" width="254" alt="鱼骨菜单含鱼骨大小、自动贴边、透明度与淡化"> |
+| <img src="desktop-menu.png" width="254" alt="小猫菜单含截图翻译、大小、自动贴边和透明度与淡化"> | <img src="fish-menu.png" width="254" alt="鱼骨菜单含截图翻译、大小、自动贴边和透明度与淡化"> |
 | 快速调整小猫，或让它打个盹 | 快速调整鱼骨，或打开翻译面板 |
 
-「大小」和「自动贴边」只改变当前工具。点「透明度与淡化」进入设置页。两边都可以开关悬停和切换取词范围。
+「大小」和「自动贴边」只改变当前工具。点「透明度与淡化」进入设置页。两边都有「截图翻译」，还可以开关悬停和切换取词范围。
 
 <a id="smart"></a>
 ## 从一个短语到选中两个字
@@ -52,7 +89,7 @@
 <table>
   <tr>
     <td width="49%" rowspan="2" align="center">
-      <img src="smart-controls.png" width="376" alt="喵译主面板中选中了智能取词和鱼骨取词">
+      <img src="panel.png" width="376" alt="喵译主面板中选中了智能取词和鱼骨取词">
     </td>
     <td width="51%" align="center">
       <img src="smart-flight.png" width="380" alt="take off 一起高亮，卡片用 plane 作为线索，译成起飞"><br>
@@ -131,13 +168,21 @@
 <a id="updates"></a>
 ## 检查更新
 
-<img align="right" src="update-menu.png" width="222" alt="软件更新菜单中，自动检查已开启，空闲时自动安装已关闭">
+<table>
+  <tr>
+    <td width="48%" align="center"><a href="settings-version.png"><img src="settings-version.png" width="328" alt="软件更新右侧显示 v4.3.6.0"></a></td>
+    <td width="52%" align="center">
+      <img src="update-menu.png" width="260" alt="软件更新菜单中，自动检查已开启，空闲时自动安装已关闭"><br>
+      <strong>自动检查</strong>会提示新版本。<br>要让程序在空闲时安装，请另开最后一项。
+    </td>
+  </tr>
+</table>
 
-按 **F1 → 软件更新**，也可以右键系统托盘图标打开「软件更新」。图中是默认设置，发现新版会提醒，安装前先询问。需要空闲时自动安装，可以单独打开最下面的开关。
+按 **F1 → 软件更新**，也可以右键系统托盘图标打开「软件更新」。左图的中英整句增强已单独安装，未安装增强包也可以正常升级。
 
-- **4.3.4 和 4.3.5 体验版**　直接检查更新，或导入 [4.3.5 签名更新包](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.5/MiaoTranslate-4.3.5-update.zip)。
-- **4.0 至 4.3.3.2**　先安装 [4.3.4 过渡版](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.4/MiaoTranslate-4.3.4-update.zip)，重启后再检查更新或导入 4.3.5 的签名包。
+- **4.3.4、4.3.5 和 4.3.6 体验版**　直接检查更新，或导入 [4.3.6 签名更新包](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.6/MiaoTranslate-4.3.6-update.zip)。
+- **4.0 至 4.3.3.2**　先安装 [4.3.4 过渡版](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.4/MiaoTranslate-4.3.4-update.zip)，重启后再检查更新或导入 4.3.6 的签名包。
 
-本地安装请选择「从本地更新包安装」，直接选择 ZIP。完成后查看版本号 **v4.3.5.0**。
+本地安装请选择「从本地更新包安装」，直接选择 ZIP。完成后查看版本号 **v4.3.6.0**。
 
 [查看版本兼容和升级说明](../../README.md#download)　·　[了解签名校验和失败恢复](../architecture.md#updates)

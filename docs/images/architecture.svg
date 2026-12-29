@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1160" height="1188" viewBox="0 0 1160 1188" role="img" aria-labelledby="title desc">
-  <title id="title">喵译 4.3.5 的桌面交互、本地翻译与签名更新</title>
-  <desc id="desc">小猫和鱼骨可以分别贴边与淡化。全屏免打扰时暂停取词。WPF 桌面端向取词进程请求单词、短语和整句候选。切换范围或语种时优先查卡片缓存，缺少的译文交给本地翻译进程。可选的中英整句模型独立运行。4.3.4 及之后的客户端读取新版清单，更早的自动更新客户端先安装过渡版。</desc>
+  <title id="title">喵译 4.3.6 如何把框选画面、文字选区和双按复制的文本译成本地结果</title>
+  <desc id="desc">WPF 桌面端将框选画面交给取词进程识别。划词通过应用提供的选区获取原文，双按复制读取最后一次复制的文本。三种方式共用本机翻译进程和结果卡。程序通过两份签名清单兼容早期版本和 4.3.4 之后的客户端。</desc>
   <defs>
     <linearGradient id="bg" x1="0" x2=".8" y1="0" y2="1">
       <stop stop-color="#f2f9f7"/><stop offset="1" stop-color="#edf4f8"/>
@@ -18,22 +18,28 @@
     </style>
   </defs>
   <rect width="1160" height="1188" rx="28" fill="url(#bg)"/>
-  <text class="head" x="42" y="62">从桌面取词到本地翻译</text>
-  <text class="kind" x="1116" y="56" text-anchor="end">Windows x64　 /　 v4.3.5</text>
-  <text class="small" x="44" y="103">桌面端决定何时取词，两个本机进程分别负责文字识别和翻译。已有结果可以直接在卡片上切换。</text>
+  <text class="head" x="42" y="62">从屏幕和选区到本地译文</text>
+  <text class="kind" x="1116" y="56" text-anchor="end">Windows x64　 /　 v4.3.6</text>
+  <text class="small" x="44" y="103">图片先识别文字，已有文本可以直接翻译。结果回到桌面端，按需复制或放入面板。</text>
 
   <g>
-    <rect x="42" y="137" width="1076" height="139" rx="20" fill="#dceef6" stroke="#adcedd" stroke-width="1.6"/>
-    <path d="M399 159V254 M757 159V254" stroke="#a6c8d8" stroke-width="1.5"/>
-    <text x="70" y="177" class="title">小猫与鱼骨</text>
-    <text x="70" y="215" class="small">各自保存大小、透明度与贴边</text>
-    <text x="70" y="247" class="small">闲置可淡化，靠近时展开</text>
-    <text x="425" y="177" class="title">临时悬停</text>
-    <text x="425" y="215" class="small">按住 Ctrl + Alt + 空格取词</text>
-    <text x="425" y="247" class="small">松开清理临时结果，恢复原模式</text>
-    <text x="784" y="177" class="title">全屏免打扰</text>
-    <text x="784" y="215" class="small">前台窗口覆盖所在屏幕时</text>
-    <text x="784" y="247" class="small">收起工具，暂停屏幕取词</text>
+    <rect x="42" y="137" width="342" height="139" rx="18" fill="#d5f2e9" stroke="#9acec0"/>
+    <rect x="409" y="137" width="342" height="139" rx="18" fill="#deedf9" stroke="#abcde4"/>
+    <rect x="776" y="137" width="342" height="139" rx="18" fill="#deedf9" stroke="#abcde4"/>
+    <g fill="none" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M69 168v-7h8m12 0h8v7m-28 11v7h8m12 0h8v-7M76 173h14" stroke="#007261"/>
+      <path d="M438 161h26v6m-26 0v-6m13 0v25m-6 0h12" stroke="#24587a"/>
+      <path d="M811 165h-5v22h24v-22h-5m-13-4h12v8h-12zm0 14h12m-12 6h8" stroke="#24587a"/>
+    </g>
+    <text x="113" y="182" class="title">框选画面</text>
+    <text x="69" y="216" class="small">悬停时拖框，或手动截图</text>
+    <text x="69" y="249" class="kind">松开后识别框内的文字</text>
+    <text x="481" y="182" class="title">划词翻译</text>
+    <text x="436" y="216" class="small">选中文字，点击「翻译」</text>
+    <text x="436" y="249" class="kind">读取应用提供的选区</text>
+    <text x="847" y="182" class="title">双按复制</text>
+    <text x="803" y="216" class="small">同一窗口两次按下 Ctrl + C</text>
+    <text x="803" y="249" class="kind">读取第二次复制的文本</text>
   </g>
 
   <g transform="translate(0 162)">
@@ -43,21 +49,21 @@
   <path d="M70 247H346" stroke="#d6e4e4"/>
   <circle cx="85" cy="286" r="16" fill="#13766a"/><text class="num" x="85" y="292">1</text>
   <text x="116" y="293" font-weight="600">接收操作</text>
-  <text x="70" y="335" class="small">面板、悬停、鱼骨、卡片</text>
+  <text x="70" y="335" class="small">快捷翻译、面板、悬停、鱼骨</text>
   <circle cx="85" cy="389" r="16" fill="#13766a"/><text class="num" x="85" y="395">2</text>
   <text x="116" y="396" font-weight="600">分派任务</text>
-  <text x="70" y="437" class="small">核对指针位置和任务编号</text>
-  <text x="70" y="470" class="small">按范围和目标语查找译文</text>
+  <text x="70" y="437" class="small">核对窗口、按键和任务状态</text>
+  <text x="70" y="470" class="small">区分画面和已有文本</text>
   <circle cx="85" cy="518" r="16" fill="#13766a"/><text class="num" x="85" y="524">3</text>
   <text x="116" y="525" font-weight="600">呈现与复制</text>
-  <text x="70" y="565" class="small">高亮原文，显示语境线索</text>
-  <text x="70" y="598" class="small">优先复制手动选择的文字</text>
+  <text x="70" y="565" class="small">结果卡支持换语言和复制</text>
+  <text x="70" y="598" class="small">放入面板前保护已有草稿</text>
 
   <g text-anchor="middle">
-    <text class="small" x="487" y="198">局部画面或摘要</text>
+    <text class="small" x="487" y="198">选框或指针画面</text>
     <path class="link" d="M388 217H584"/>
     <path class="link" d="M586 269H390"/>
-    <text class="small" x="487" y="301">范围、标记与释义</text>
+    <text class="small" x="487" y="301">多行原文或取词结果</text>
     <text class="kind" x="487" y="369">UTF-8 · JSON</text>
     <text class="small" x="487" y="451">原文、方向与语境</text>
     <path class="link" d="M388 471H584"/>
@@ -69,27 +75,27 @@
   <text class="title" x="626" y="185">取词进程</text>
   <text class="kind" x="1090" y="184" text-anchor="end">Python · reader</text>
   <text x="626" y="231">PaddleOCR　·　ONNX Runtime</text>
-  <text class="small" x="626" y="272">定位落点，识别单词、短语与整句</text>
-  <text class="small" x="626" y="306">判断方向和词义，返回多段高亮位置</text>
+  <text class="small" x="626" y="272">框选按行识别，保留较大的段落间隔</text>
+  <text class="small" x="626" y="306">指针取词返回单词、短语和整句候选</text>
 
   <rect class="card" x="600" y="371" width="518" height="225" rx="22"/>
   <text class="title" x="626" y="417">翻译进程</text>
   <text class="kind" x="1090" y="416" text-anchor="end">Python · engine</text>
   <text x="626" y="462">多语词典　·　CTranslate2</text>
-  <text class="small" x="626" y="503">识别句中折行，按当前句和前文选义</text>
+  <text class="small" x="626" y="503">快捷翻译处理全文，沿用语言偏好</text>
   <text class="small" x="626" y="537">标准模型 NLLB-200，双语备用 OPUS-MT</text>
-  <text class="small" x="626" y="571">核对关键信息，按译文词界重新分行</text>
+  <text class="small" x="626" y="571">按语境选义，处理断行并核对关键信息</text>
 
   <path class="link" marker-start="url(#arrow)" d="M854 610V655"/>
   <text class="small" x="877" y="638">独立管道</text>
   <rect x="42" y="669" width="1076" height="118" rx="20" fill="#def2ec" stroke="#9acfc0" stroke-width="1.6"/>
   <text class="title" x="70" y="713">中英整句增强</text>
   <text class="kind" x="1090" y="711" text-anchor="end">可选子进程　/　HY-MT1.5-1.8B　·　llama.cpp</text>
-  <text x="70" y="758">参考前文和术语生成候选，检查是否复述前文或遗漏词义。组件不可用时回到标准翻译。</text>
+  <text x="70" y="758">按需结合前文和术语生成译文。增强组件不可用时使用标准翻译。</text>
   </g>
   <rect class="card" x="42" y="976" width="1076" height="181" rx="20"/>
   <text class="kind" x="70" y="1016">版本发现</text>
-  <text class="small" x="204" y="1016">4.0 至 4.3.3.2 读原清单，先装 4.3.4。重启后读 v2 清单，升级至 4.3.5。</text>
+  <text class="small" x="204" y="1016">4.0 至 4.3.3.2 先通过原清单安装 4.3.4。4.3.4 和 4.3.5 通过 v2 清单升级至 4.3.6。</text>
   <text class="kind" x="70" y="1063">安装更新</text>
   <text class="small" x="204" y="1063">在线或本地 ZIP　→　验证签名与文件　→　备份替换　→　确认启动，失败时尝试恢复</text>
   <path d="M70 1090H1090" stroke="#c2d9d8"/>
