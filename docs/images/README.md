@@ -1,10 +1,34 @@
-[喵译首页](../../README.md)　·　[使用指南](../translation.md)　·　[技术架构](../architecture.md)　·　[下载 4.3.7](https://github.com/haod-lede/MiaoTranslate-Releases/releases/tag/v4.3.7)
+[喵译首页](../../README.md)　·　[使用指南](../translation.md)　·　[技术架构](../architecture.md)　·　[下载 4.3.8](https://github.com/haod-lede/MiaoTranslate-Releases/releases/tag/v4.3.8)
 
-# 喵译 4.3.7 界面与操作图集
+# 喵译 4.3.8 界面与操作图集
 
-[翻译弹窗](#popup)　·　[快捷翻译](#quick)　·　[小猫与鱼骨](#settings)　·　[桌面菜单](#menus)　·　[取词和复制](#smart)　·　[切换语言](#direction)　·　[检查更新](#updates)
+[换毛与互动](#kitten)　·　[翻译弹窗](#popup)　·　[快捷翻译](#quick)　·　[小猫与鱼骨](#settings)　·　[桌面菜单](#menus)　·　[取词和复制](#smart)　·　[切换语言](#direction)　·　[检查更新](#updates)
 
-主面板、翻译弹窗、快捷翻译、设置和右键菜单使用 4.3.7 正式版的界面与示例文字。各组截图采用不同的大小与透明度，方便看清变化。短语和复制示例沿用 4.3.3.1 的实际界面。部分早期动画只有两档取词范围，当前版本还可选择「智能」。
+主面板、翻译弹窗、快捷翻译、设置和右键菜单使用 4.3.8 正式版的界面与示例文字。各组截图采用不同的大小与透明度，方便看清变化。短语和复制示例沿用 4.3.3.1 的实际界面。部分早期动画只有两档取词范围，当前版本还可选择「智能」。
+
+<a id="kitten"></a>
+## 从面板到换毛只要点一下
+
+| 面板底栏 | 小猫换毛 |
+| :---: | :---: |
+| [![原文和译文仍在，面板底栏左侧是桌面小猫](wardrobe-entry.png)](wardrobe-entry.png) | [![小猫换毛页面选中了雾蓝布偶，当前追逐频率为偶尔](wardrobe-page.png)](wardrobe-page.png) |
+| 单击左下角 **桌面小猫**。图里正在用鱼骨取词 | 点选品种和颜色，按 **Esc** 返回，鱼骨模式不变 |
+
+### 四种品种，六种毛色
+
+[![小猫外观对照表。每一行是一个品种，每一列是一种毛色](kitten-coats.png)](kitten-coats.png)
+
+按 **F1 → 小猫与互动** 也能进入。右键小猫的「小猫与互动」旁会显示当前品种。
+
+| 默认的杏橘田园猫 | 换成银白布偶 |
+| :---: | :---: |
+| [![小猫与互动页选中田园猫和杏橘](kitten-default.png)](kitten-default.png) | [![同一页面选中布偶和银白](kitten-settings.png)](kitten-settings.png) |
+
+### 看它从趴下到伸懒腰
+
+[![四个品种的趴下、打盹、伸懒腰、摸摸头、喂小鱼干和追鱼骨动作对照](kitten-actions.png)](kitten-actions.png)
+
+在换毛页可先点动作按钮试一遍。真正追逐时要收起面板，让两个桌面工具在同一屏幕展开。希望它待在原地，可以选「关闭」。[摸头、喂食和作息说明](../translation.md#kitten)　·　[查看右键菜单](#menus)
 
 <a id="popup"></a>
 ## 同一段译文，换两种背景看看
@@ -108,7 +132,7 @@
 
 | 右键小猫 | 右键鱼骨 |
 | :---: | :---: |
-| <img src="desktop-menu.png" width="254" alt="小猫菜单含截图翻译、大小、自动贴边和透明度与淡化"> | <img src="fish-menu.png" width="254" alt="鱼骨菜单含截图翻译、大小、自动贴边和透明度与淡化"> |
+| <img src="desktop-menu.png" width="254" alt="小猫菜单新增喂小鱼干、小猫与互动，并保留大小和贴边等选项"> | <img src="fish-menu.png" width="254" alt="鱼骨菜单含截图翻译、大小、自动贴边和透明度与淡化"> |
 | 快速调整小猫，或让它打个盹 | 快速调整鱼骨，或打开翻译面板 |
 
 「大小」和「自动贴边」只改变当前工具。点「透明度与淡化」进入设置页。两边都有「截图翻译」，还可以开关悬停和切换取词范围。
@@ -145,7 +169,7 @@
 
 ## 在桌面上切换模式
 
-点击或拖动底部的玻璃滑条，松开时切换模式。按住滑条时按 Esc 可以取消这次操作。
+单击「桌面小猫」打开换毛页，拖动滑块到最左边可只显示小猫。单击「鱼骨取词」或「悬停翻译」直接切换。下方是早期版本的拖动示例。
 
 <p align="center">
   <img src="motion.gif" width="790" alt="水珠高光滑到选中的位置，鱼骨移动时游动，找到文字才出现水波">
@@ -202,7 +226,7 @@
 
 <table>
   <tr>
-    <td width="48%" align="center"><a href="settings-version.png"><img src="settings-version.png" width="328" alt="软件更新右侧显示 v4.3.7.0"></a></td>
+    <td width="48%" align="center"><a href="settings-version.png"><img src="settings-version.png" width="328" alt="软件更新右侧显示 v4.3.8.0"></a></td>
     <td width="52%" align="center">
       <img src="update-menu.png" width="260" alt="软件更新菜单中，自动检查已开启，空闲时自动安装已关闭"><br>
       <strong>自动检查</strong>会提示新版本。<br>要让程序在空闲时安装，请另开最后一项。
@@ -212,9 +236,9 @@
 
 按 **F1 → 软件更新**，也可以右键系统托盘图标打开「软件更新」。左图的中英整句增强已单独安装，未安装增强包也可以正常升级。
 
-- **4.3.4 至 4.3.6 和 4.3.7 体验版**　直接检查更新，或导入 [4.3.7 签名更新包](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.7/MiaoTranslate-4.3.7-update.zip)。
-- **4.0 至 4.3.3.2**　先安装 [4.3.4 过渡版](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.4/MiaoTranslate-4.3.4-update.zip)，重启后再检查更新或导入 4.3.7 的签名包。
+- **4.3.4 至 4.3.7 和 4.3.8 体验版**　直接检查更新，或导入 [4.3.8 签名更新包](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.8/MiaoTranslate-4.3.8-update.zip)。
+- **4.0 至 4.3.3.2**　先安装 [4.3.4 过渡版](https://github.com/haod-lede/MiaoTranslate-Releases/releases/download/v4.3.4/MiaoTranslate-4.3.4-update.zip)，重启后再检查更新或导入 4.3.8 的签名包。
 
-本地安装请选择「从本地更新包安装」，直接选择 ZIP。完成后查看版本号 **v4.3.7.0**。
+本地安装请选择「从本地更新包安装」，直接选择 ZIP。完成后查看版本号 **v4.3.8.0**。
 
 [查看版本兼容和升级说明](../../README.md#download)　·　[了解签名校验和失败恢复](../architecture.md#updates)

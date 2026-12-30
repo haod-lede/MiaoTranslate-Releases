@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="1396" viewBox="0 0 1160 1396" role="img" aria-labelledby="title desc">
-  <title id="title">喵译 4.3.7 的本地翻译流程、弹窗配色与签名更新</title>
-  <desc id="desc">WPF 桌面端将框选画面交给取词进程识别。划词通过应用提供的选区获取原文，双按复制读取最后一次复制的文本。三种方式共用本机翻译进程和结果卡。桌面进程在弹窗显示前按需读取下方色块，根据亮度和透明度选择配色。程序通过两份签名清单兼容早期版本和 4.3.4 之后的客户端。</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="1604" viewBox="0 0 1160 1604" role="img" aria-labelledby="title desc">
+  <title id="title">喵译 4.3.8 的本地翻译、桌面小猫与签名更新</title>
+  <desc id="desc">WPF 桌面端将框选画面交给取词进程识别。划词通过应用提供的选区获取原文，双按复制读取最后一次复制的文本。三种方式共用本机翻译进程和结果卡。桌面进程在弹窗显示前按需读取下方色块，根据亮度和透明度选择配色。桌面进程处理小猫换毛与互动，翻译时暂停追逐。程序通过两份签名清单兼容早期版本和 4.3.4 之后的客户端。</desc>
   <defs>
     <linearGradient id="bg" x1="0" x2=".8" y1="0" y2="1">
       <stop stop-color="#f2f9f7"/><stop offset="1" stop-color="#edf4f8"/>
@@ -17,9 +17,9 @@
       .num {font-weight:700;fill:#f4ffff;font-size:18px;text-anchor:middle}
     </style>
   </defs>
-  <rect width="1160" height="1396" rx="28" fill="url(#bg)"/>
-  <text class="head" x="42" y="62">从屏幕取词到翻译弹窗</text>
-  <text class="kind" x="1116" y="56" text-anchor="end">Windows x64　 /　 v4.3.7</text>
+  <rect width="1160" height="1604" rx="28" fill="url(#bg)"/>
+  <text class="head" x="42" y="62">喵译如何在桌面上工作</text>
+  <text class="kind" x="1116" y="56" text-anchor="end">Windows x64　 /　 v4.3.8</text>
   <text class="small" x="44" y="103">图片先识别文字，已有文本可以直接翻译。结果回到桌面端，按需复制或放入面板。</text>
 
   <g>
@@ -112,10 +112,25 @@
     <text x="252" y="33" text-anchor="middle" style="fill:#00695d;font-size:17px">浅色弹窗</text>
     <text x="252" y="62" text-anchor="middle" style="fill:#183847;font-weight:600">猫 · cat</text>
   </g>
-  <g transform="translate(0 208)">
+  <g transform="translate(0 1184)">
+    <rect x="42" y="0" width="1076" height="182" rx="20" fill="#e3f6ef" stroke="#9acfc0" stroke-width="1.6"/>
+    <text class="title" x="70" y="40">桌面小猫</text>
+    <text class="small" x="250" y="39">桌面主进程　/　外观和互动状态保存在本机，动作无需调用翻译模型</text>
+    <path d="M70 60H1090M405 76V157M754 76V157" stroke="#abd5ca" stroke-width="1.5"/>
+    <text class="kind" x="70" y="94">换毛与预览</text>
+    <text class="small" x="70" y="125">后台加载品种，切换毛色</text>
+    <text class="small" x="70" y="153">同步头像、预览和桌面小猫</text>
+    <text class="kind" x="431" y="94">空闲与互动</text>
+    <text class="small" x="431" y="125">趴下、入睡、醒来伸懒腰</text>
+    <text class="small" x="431" y="153">区分摸头、喂食和拖动</text>
+    <text class="kind" x="782" y="94">追逐与返回</text>
+    <text class="small" x="782" y="125">检查屏幕边界和工具状态</text>
+    <text class="small" x="782" y="153">取词优先，保留停放位置</text>
+  </g>
+  <g transform="translate(0 416)">
   <rect class="card" x="42" y="976" width="1076" height="181" rx="20"/>
   <text class="kind" x="70" y="1016">版本发现</text>
-  <text class="small" x="204" y="1016">4.0 至 4.3.3.2 先通过原清单安装 4.3.4。4.3.4 至 4.3.6 通过 v2 清单升级至 4.3.7。</text>
+  <text class="small" x="204" y="1016">4.0 至 4.3.3.2 先通过原清单安装 4.3.4。4.3.4 至 4.3.7 通过 v2 清单升级至 4.3.8。</text>
   <text class="kind" x="70" y="1063">安装更新</text>
   <text class="small" x="204" y="1063">在线或本地 ZIP　→　验证签名与文件　→　备份替换　→　确认启动，失败时尝试恢复</text>
   <path d="M70 1090H1090" stroke="#c2d9d8"/>
